@@ -1,10 +1,10 @@
 /* Versioned shell cache; original SK Magic monthly price data is always network loaded. */
-const CACHE_NAME='sk-quote-shell-v2.2.1';
+const CACHE_NAME='sk-quote-shell-v2.2.1-install-20261201';
 const APP_SHELL=[
  './','./index.html','./manifest.webmanifest',
  './assets/style.v1.8.0.css','./assets/detail-polish.v1.9.6.css',
  './assets/feature-curation.v1.9.9.css','./assets/mobile.v2.1.0.css',
- './assets/app.v2.1.0.js','./assets/mobile-pwa.v2.1.0.js',
+ './assets/app.v2.1.0.js','./assets/mobile-pwa.v2.1.0.js?v=20261201',
  './assets/admin-access.v2.2.0.css','./assets/admin-access.v2.2.1.js','./assets/app.v2.2.0.js',
  './assets/skmagic_logo_fitted.png','./assets/skmagic_logo_original.png',
  './assets/pwa-icon-192.png','./assets/pwa-icon-512.png','./assets/pwa-icon-maskable-512.png','./assets/apple-touch-icon.png',
