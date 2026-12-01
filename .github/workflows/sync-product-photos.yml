@@ -1,0 +1,29 @@
+name: Update SK Magic original product photos
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror-photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Cache original SK Magic product photos for GitHub Pages
+        run: python scripts/sync_product_images.py
+      - name: Commit cached photos and manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/product-photos assets/product-images.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update original SK Magic quote product photos"
+            git push
+          fi
