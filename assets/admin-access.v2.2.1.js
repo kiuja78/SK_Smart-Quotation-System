@@ -1,8 +1,8 @@
-/* SK Magic V2.2 - client-side UI access code. NOT server authorization. */
+/* SK Magic V2.2.1 - client-side UI access code. NOT server authorization. */
 (()=>{
   'use strict';
-  const ACCESS_SHA256='92652f05d57bd55f045db35d52936171977f0f4c5bfd4637b7bd490dd0536818';
-  const SESSION_KEY='skmagic_quote_admin_session_v2.2';
+  const ACCESS_SHA256='c39fa4bffeeadb5c443a473064ee40f43281f43b5cce3c197218d8bd2f7a2166';
+  const SESSION_KEY='skmagic_quote_admin_session_v2.2.1';
   const $=id=>document.getElementById(id);
   let unlocked=false;
   try{unlocked=sessionStorage.getItem(SESSION_KEY)==='unlocked';}catch(e){}
@@ -22,7 +22,7 @@
     requestAnimationFrame(()=>$('adminAccessCode')?.focus());
   }
   async function hashCode(input){
-    const canonical=String(input||'').toUpperCase().replace(/[\s-]+/g,'');
+    const canonical=String(input||''); // Exact case-sensitive entry, including punctuation.
     const bytes=new TextEncoder().encode(canonical);
     const digest=await crypto.subtle.digest('SHA-256',bytes);
     return [...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('');
