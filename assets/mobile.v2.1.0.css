@@ -1,0 +1,207 @@
+/* V2.0.0 Mobile UI; A4/paper markup and print layout are intentionally unchanged. */
+.mobile-brand-identity,.mobile-quote-tabs,.app-install-banner{display:none}
+.app-install-button{
+  border:1px solid #efc9c9;background:#fff5f3;color:#b52e39;
+  border-radius:12px;font-size:12px;font-weight:950;padding:11px 13px;
+  white-space:nowrap;min-height:40px;display:inline-flex;align-items:center;gap:6px;
+}
+.app-install-button span{font-size:18px;line-height:1;color:#c83042}
+.app-install-button:focus-visible,.mobile-quote-tab:focus-visible,.install-guide-sheet button:focus-visible{outline:3px solid #72b5ed;outline-offset:2px}
+.app-install-button[disabled]{opacity:.6;cursor:default}
+.install-guide-backdrop{position:fixed;inset:0;background:rgba(13,34,55,.6);z-index:2500;display:grid;place-items:center;padding:14px}
+.install-guide-sheet{background:#fff;box-shadow:0 16px 55px #13223950;width:min(480px,100%);max-height:calc(100dvh - 28px);overflow:auto;border-radius:21px;padding:23px}
+.install-guide-top{display:flex;justify-content:space-between;gap:14px;align-items:start;margin-bottom:14px}
+.install-guide-top small{color:#db3442;font-size:10px;font-weight:950;letter-spacing:1.2px}
+.install-guide-top h2{font-size:20px;line-height:1.4;margin:3px 0 0;color:#19324d}
+.install-guide-top button{border:0;background:#f2f5f8;color:#54677a;border-radius:9px;width:38px;height:38px;font-size:25px}
+.install-guide-body{line-height:1.7;color:#31465c;font-size:14px}
+.install-guide-body p{margin:0 0 13px}
+.install-guide-body ol{padding-left:23px;margin:10px 0 18px}
+.install-guide-body li{padding:4px 0}
+.install-guide-body .guide-note{font-size:12px;color:#6d8196;background:#f3f7fa;padding:11px;border-radius:9px}
+.install-guide-done{width:100%;border:0;background:#e73546;color:#fff;border-radius:12px;min-height:47px;font-weight:900;font-size:14px}
+@media screen and (max-width:960px){
+  html,body{width:100%!important;max-width:100%!important;height:auto!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior-x:none}
+  body{font-size:14px!important;background:#f3f7fb!important;padding-bottom:calc(80px + env(safe-area-inset-bottom))!important}
+  .app-shell,.app-main{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-width:100%!important;overflow:visible!important}
+  .sidebar{display:contents!important}
+  .sidebar .brand,.sidebar .sidebar-bottom{display:none!important}
+  .sidebar .nav{
+    display:grid!important;position:fixed!important;bottom:0!important;left:0!important;right:0!important;top:auto!important;
+    width:100%!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:2px!important;
+    padding:6px max(7px,env(safe-area-inset-left)) calc(6px + env(safe-area-inset-bottom)) max(7px,env(safe-area-inset-right))!important;
+    margin:0!important;background:#fff!important;border-top:1px solid #e1e9f1!important;
+    box-shadow:0 -5px 22px #1833481c!important;z-index:450!important;box-sizing:border-box!important;
+  }
+  .sidebar .nav-btn,.sidebar .nav .nav-btn{
+    min-width:0!important;width:100%!important;min-height:56px!important;display:flex!important;flex-direction:column!important;
+    gap:3px!important;justify-content:center!important;align-items:center!important;text-align:center!important;
+    border:0!important;border-radius:10px!important;padding:7px 1px!important;margin:0!important;
+    background:transparent!important;color:#546b81!important;box-shadow:none!important;
+    font-size:10.2px!important;line-height:1.2!important;font-weight:900!important;
+  }
+  .sidebar .nav .nav-btn.active{color:#c42f42!important;background:#fff1f3!important;box-shadow:none!important}
+  .sidebar .nav-btn span.nav-icon{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    width:23px!important;height:23px!important;min-width:23px!important;flex:0 0 23px!important;
+    margin:0!important;padding:0!important;background:transparent!important;border:0!important;color:inherit!important;
+  }
+  .sidebar .nav-btn .nav-icon svg{height:22px!important;width:22px!important;stroke-width:1.9px}
+  .sidebar .nav-btn .nav-label{
+    display:block!important;width:100%!important;color:inherit!important;margin:0!important;
+    font-size:10.1px!important;font-weight:850!important;white-space:nowrap!important;
+    overflow:hidden!important;text-overflow:ellipsis!important;
+  }
+  .sidebar .nav-btn .nav-arrow{display:none!important}
+  .sidebar .nav .nav-btn.active .nav-label,.sidebar .nav .nav-btn.active .nav-icon{color:#c42f42!important}
+  .app-top{
+    position:sticky!important;top:0!important;z-index:180!important;background:#fff!important;
+    border-bottom:1px solid #e2eaf2!important;padding:8px 12px 8px!important;margin:0!important;
+    display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;align-items:center!important;
+    gap:8px!important;box-shadow:0 3px 12px #122b4210!important;
+  }
+  .mobile-brand-identity{display:flex!important;align-items:center;gap:7px;grid-column:1;grid-row:1;min-width:0}
+  .mobile-brand-identity img{width:68px;height:35px;object-fit:contain;flex:none}
+  .mobile-brand-identity span{font-weight:950;font-size:14px;letter-spacing:-.5px;color:#1d3b58;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+  .app-top>.app-top-title{display:none!important}
+  .app-top .top-tools{grid-column:2;grid-row:1;margin:0!important;gap:5px!important;justify-content:flex-end!important}
+  .app-top .top-tools .quiet-link,.app-top .status-pill{display:none!important}
+  .app-install-button{min-height:39px;padding:9px 11px;font-size:11.5px;box-shadow:none}
+  .global-alert{margin:10px!important;padding:12px!important;line-height:1.5!important;font-size:12px!important}
+  #page-write{max-width:100%!important;overflow:visible!important}
+  .mobile-quote-tabs{display:grid!important;grid-template-columns:1fr 1fr;gap:7px;padding:10px 12px 2px;background:#f3f7fb;position:sticky;top:51px;z-index:160}
+  .mobile-quote-tab{min-height:45px;display:flex;align-items:center;justify-content:center;border:1px solid #d5e0ed;border-radius:12px;background:#fff;color:#60738a;font-weight:900;font-size:13px}
+  .mobile-quote-tab.active{border-color:#d73545;background:#e63747;color:white;box-shadow:0 5px 12px #c8324820}
+  #page-write .workspace{display:block!important;width:100%!important;max-width:100%!important;min-height:0!important;height:auto!important;overflow:visible!important;padding:9px 10px 15px!important;margin:0!important}
+  #page-write .editor-column,#page-write .preview-column{
+    display:flex!important;flex-direction:column!important;width:100%!important;max-width:100%!important;
+    height:auto!important;min-height:0!important;overflow:visible!important;scrollbar-gutter:auto!important;
+    position:relative!important;top:auto!important;left:auto!important;margin:0!important;
+    border:0!important;border-radius:14px!important;padding:12px!important;
+  }
+  #page-write[data-mobile-view="preview"] .editor-column{display:none!important}
+  #page-write[data-mobile-view="editor"] .preview-column{display:none!important}
+  #page-write .editor-column{gap:12px!important;background:#e9f2fa!important}
+  #page-write .preview-column{background:#edf3f9!important;align-items:stretch!important;overflow-x:hidden!important}
+  .editor-intro{padding:3px 4px!important;align-items:center!important}
+  .editor-intro span{font-size:15px!important}
+  .editor-intro small{font-size:11px!important;max-width:65%}
+  #page-write .editor-column .panel.editor-step{
+    padding:17px 14px!important;border-radius:15px!important;box-shadow:0 3px 12px #142f5010!important;
+    min-width:0!important;margin:0!important;
+  }
+  .editor-step .panel-head{gap:7px!important;align-items:center!important}
+  .editor-step .panel-head h2{font-size:17px!important}
+  .editor-step .panel-head .subtle-tag{font-size:10px!important;padding:6px 8px!important;min-width:0!important}
+  .editor-step .panel-toggle{min-height:40px!important;padding:8px 9px!important;font-size:11px!important}
+  .editor-column .panel .two-input{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+  #page-write .editor-column .panel label{font-size:12.5px!important;line-height:1.45!important;min-width:0!important}
+  #page-write .editor-column .panel label input:not([type=checkbox]):not([type=file]),
+  #page-write .editor-column .panel label select,#page-write .editor-column .panel label textarea{
+    width:100%!important;min-height:46px!important;padding:11px!important;border-radius:10px!important;
+    font-size:16px!important;line-height:1.45!important;max-width:100%!important;
+  }
+  .editor-column .panel input[type=checkbox]{min-width:18px;min-height:18px}
+  .editor-column .panel .manager-pick-line{display:grid!important;grid-template-columns:1fr!important;gap:0!important}
+  .editor-column .manager-pick-line .secondary-btn{width:100%!important;min-height:44px!important;margin:0 0 12px!important}
+  .editor-column .panel .check-row{min-height:47px!important;padding:11px!important}
+  .editor-column .panel .check-row b{font-size:13px!important}
+  .editor-column .panel .check-row small{font-size:11px!important;line-height:1.5!important}
+  .editor-column .panel .btn-grid{grid-template-columns:minmax(0,1.6fr) minmax(90px,1fr)!important;gap:8px!important}
+  .editor-column button,.editor-column .secondary-btn,.editor-column .primary-btn{min-height:44px!important}
+  .editor-column .panel .added-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .editor-column .panel .added-grid label input{font-size:15px!important}
+  .editor-column .panel .added-card{overflow:hidden!important}
+  .sq-feature-option{min-width:0!important;grid-template-columns:20px minmax(0,1fr) 44px!important;padding:8px 6px!important;gap:6px!important}
+  .sq-feature-option textarea{font-size:14px!important;line-height:1.5!important;min-height:60px!important;resize:vertical!important}
+  .sq-feature-option .sq-feature-delete{min-height:42px!important;font-size:12px!important}
+  .sq-feature-chooser-body{min-width:0!important}
+  .preview-toolbar{display:block!important;margin:0 0 10px!important;padding:0!important}
+  .preview-toolbar h2{font-size:15px!important;margin-bottom:9px!important}
+  .preview-toolbar small{font-size:10px!important}
+  .toolbar-actions{display:grid!important;grid-template-columns:minmax(0,1.45fr) repeat(2,minmax(0,1fr))!important;gap:7px!important;width:100%!important}
+  .toolbar-actions .tool-btn{width:100%!important;min-width:0!important;white-space:normal!important;font-size:11px!important;min-height:45px!important;padding:8px 4px!important;line-height:1.3!important}
+  #paper.paper{display:block!important;width:794px!important;max-width:794px!important;min-height:0!important;margin:0!important;padding:0!important;transform-origin:top left!important;}
+  #paper .paper-page{width:794px!important;max-width:794px!important}
+  .preview-footnote{font-size:11.5px!important;line-height:1.55!important;text-align:center!important;margin:10px 0 0!important}
+  .wide-page{padding:12px!important;max-width:100%!important}
+  .wide-page .page-title{margin:7px 0 12px!important}
+  .wide-page .page-title h2{font-size:20px!important}
+  .wide-page .panel{padding:15px!important;border-radius:15px!important}
+  .wide-page .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+  .wide-page .catalog-card{min-width:0!important;padding:10px!important}
+  .wide-page .history-entry{display:block!important}
+  .wide-page .history-entry>div:last-child{margin-top:10px;display:flex;flex-wrap:wrap;gap:7px}
+  .manager-workspace{grid-template-columns:1fr!important;gap:11px!important}
+  .toast{bottom:calc(85px + env(safe-area-inset-bottom))!important;max-width:calc(100vw - 28px)!important}
+  .modal-backdrop{padding:0!important;align-items:flex-end!important}
+  .image-modal{max-height:calc(100dvh - env(safe-area-inset-top))!important;border-radius:18px 18px 0 0!important}
+  .modal-head{padding:12px 14px!important}
+  .modal-head b{font-size:15px!important}
+  .modal-image-wrap{padding:10px!important;min-height:180px!important}
+  .modal-footer{padding:10px 14px calc(12px + env(safe-area-inset-bottom))!important}
+  .modal-footer>div .primary-btn,.modal-footer>div .secondary-btn{min-height:44px!important;flex:1}
+  .modal-footer>div{display:flex!important;gap:8px!important}
+  .app-install-banner{
+    position:fixed;display:flex;align-items:center;gap:9px;bottom:calc(75px + env(safe-area-inset-bottom));
+    left:10px;right:10px;z-index:550;background:#fff;color:#21364d;
+    border:1px solid #d5e1ed;border-radius:17px;padding:10px 8px;
+    box-shadow:0 11px 38px #14283a33;
+  }
+  .app-install-banner-icon{width:37px;height:37px;flex:0 0 37px;border-radius:10px;overflow:hidden;border:1px solid #e0e7ee;background:#fff}
+  .app-install-banner-icon img{width:100%;height:100%;object-fit:contain}
+  .app-install-banner-text{flex:1;min-width:0}
+  .app-install-banner-text strong{font-size:12.3px;display:block;line-height:1.45}
+  .app-install-banner-text small{font-size:10px;color:#748498;display:block;margin-top:2px}
+  #appBannerInstall{border:0;border-radius:9px;background:#e73443;color:#fff;min-height:36px;padding:0 12px;font-weight:900;font-size:12px}
+  .app-install-banner-close{border:0;background:#eff4f8;color:#758599;border-radius:8px;width:29px;height:34px;font-size:20px}
+}
+@media screen and (max-width:390px){
+  .mobile-brand-identity img{width:54px!important}
+  .mobile-brand-identity span{font-size:13px!important}
+  .mobile-quote-tab{font-size:12px!important}
+  #page-write .editor-column .panel .two-input.recipient-options,
+  #page-write .editor-column .sq-existing-inputs .two-input,
+  #page-write .editor-column .manual-promo-amount-row{grid-template-columns:1fr!important}
+  .app-install-banner-text small{display:none}
+}
+@media screen and (min-width:961px) and (max-width:1200px){
+  .app-install-button{font-size:11px!important;padding:9px!important}
+}
+@media print{
+  .mobile-brand-identity,.mobile-quote-tabs,.app-install-button,.app-install-banner,.install-guide-backdrop{display:none!important}
+}
+
+/* V2.1: the mobile editor preview is display:none. Layout calculations must
+   temporarily see an A4-sized offscreen page rather than zero-size elements. */
+@media screen and (max-width:960px){
+  html.sq-print-measuring #page-write .preview-column{
+    display:block!important;position:fixed!important;left:-12000px!important;top:0!important;
+    width:940px!important;max-width:none!important;min-width:940px!important;
+    height:auto!important;max-height:none!important;overflow:visible!important;
+    visibility:hidden!important;pointer-events:none!important;z-index:-10!important;
+  }
+  html.sq-print-measuring #page-write #paper{zoom:1!important;width:794px!important;max-width:794px!important}
+  #savePdfBtn,#printBtn{display:none!important}
+  .modal-footer .desktop-export-btn{display:none!important}
+  .modal-footer>div{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px!important}
+  .mobile-share-btn{border:0;border-radius:11px;padding:11px 5px;min-width:0;min-height:46px;
+     font-weight:900;font-size:12px;color:#fff;background:#284a67;line-height:1.2}
+  .mobile-share-btn.kakao{background:#f7dd27;color:#332a00}
+  .mobile-share-btn.gallery{background:#db3245}
+  .mobile-share-btn.sms{background:#237c6d}
+  #openImageBtn{font-size:12px!important;min-height:42px!important}
+}
+@media screen and (min-width:961px){
+  .mobile-share-btn{display:none!important}
+}
+@media print{.mobile-share-btn{display:none!important}}
+
+/* Measure correctly even if the user is on the manager/history/settings page. */
+@media screen and (max-width:960px){
+ html.sq-print-measuring #page-write{
+  display:block!important;position:fixed!important;left:-15000px!important;top:0!important;
+  width:1100px!important;min-width:1100px!important;height:auto!important;
+  visibility:hidden!important;pointer-events:none!important;z-index:-100!important;
+ }
+}
