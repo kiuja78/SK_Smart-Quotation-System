@@ -4,8 +4,6 @@
   const $=(id)=>document.getElementById(id);
   const MOBILE_QUERY='(max-width: 960px)';
   let pendingInstallPrompt=null;
-  const explicitInstall=new URLSearchParams(location.search).get('install')==='1';
-  const introKey='sk_magic_quote_install_intro_seen_v1';
   let installed=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
   function isMobileLayout(){return window.matchMedia(MOBILE_QUERY).matches}
   function isIOS(){return /iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
@@ -67,11 +65,6 @@
         <ol><li>사이트를 Chrome 또는 Edge로 여세요.</li><li>주소창 오른쪽 <strong>설치 아이콘</strong> 또는 브라우저의 <strong>앱 설치</strong> 메뉴를 선택하세요.</li><li>설치 후 바탕화면·시작 메뉴에서 열고, 필요하면 작업 표시줄에 고정하세요.</li></ol>
         <p class="guide-note">브라우저 정책으로 설치 버튼이 표시되지 않는 경우, '바로가기 만들기' 메뉴를 이용할 수 있습니다.</p>`;
     }
-    if(pendingInstallPrompt&&!installed){
-      body.insertAdjacentHTML('afterbegin','<p><strong>아래 설치 버튼을 누르면 브라우저의 설치 확인창이 열립니다.</strong></p>');
-    }
-    const finish=$('appInstallGuideDone');
-    if(finish)finish.textContent=pendingInstallPrompt&&!installed?'지금 앱 설치하기':'확인';
     sheet.classList.remove('hidden');
     $('appInstallClose')?.focus();
   }
@@ -105,10 +98,7 @@
       hideBanner();try{sessionStorage.setItem('sk_magic_install_dismissed','1')}catch(e){}
     });
     $('appInstallClose')?.addEventListener('click',closeInstallGuide);
-    $('appInstallGuideDone')?.addEventListener('click',()=>{
-      if(!installed&&pendingInstallPrompt){closeInstallGuide();void handleInstallClick()}
-      else closeInstallGuide();
-    });
+    $('appInstallGuideDone')?.addEventListener('click',closeInstallGuide);
     $('appInstallGuide')?.addEventListener('click',e=>{if(e.target.id==='appInstallGuide')closeInstallGuide()});
     document.addEventListener('keydown',e=>{if(e.key==='Escape')closeInstallGuide()});
     window.addEventListener('resize',()=>requestAnimationFrame(fitMobilePaper));
@@ -117,14 +107,6 @@
     updateQuoteView('editor',false);
     updateInstallButton();
     showBannerIfUseful();
-    if(!installed){
-      let seen=false;
-      try{seen=localStorage.getItem(introKey)==='1'}catch(e){}
-      if(explicitInstall||!seen){
-        try{localStorage.setItem(introKey,'1')}catch(e){}
-        setTimeout(()=>{if(!installed&&!document.querySelector('dialog[open]'))openInstallGuide()},explicitInstall?300:1100);
-      }
-    }
     if('serviceWorker'in navigator&&location.protocol==='https:'||('serviceWorker'in navigator&&location.hostname==='localhost')){
       navigator.serviceWorker.register('./service-worker.js',{scope:'./'}).catch(e=>console.warn('PWA 서비스워커 설치 실패',e));
     }
@@ -132,7 +114,6 @@
   window.addEventListener('beforeinstallprompt',event=>{
     // Chrome/Edge send this only when installable; keep the decision with user.
     event.preventDefault();pendingInstallPrompt=event;updateInstallButton();
-    if(!$('appInstallGuide')?.classList.contains('hidden'))openInstallGuide();
   });
   window.addEventListener('appinstalled',()=>{installed=true;pendingInstallPrompt=null;updateInstallButton();closeInstallGuide()});
   document.addEventListener('DOMContentLoaded',init);
