@@ -5,7 +5,7 @@ on:
     paths:
       - '.github/workflows/verify-quote-export.yml'
       - 'scripts/smoke-export.cjs'
-      - 'assets/app.v2.3.0.js'
+      - 'assets/app.v2.3.1.js'
       - 'index.html'
   workflow_dispatch:
 permissions:
@@ -21,7 +21,7 @@ jobs:
           node-version: '22'
       - name: Syntax check
         run: |
-          node --check assets/app.v2.3.0.js
+          node --check assets/app.v2.3.1.js
           node --check assets/mobile-pwa.v2.1.0.js
           node --check service-worker.js
           node --check assets/vendor/html2canvas-1.4.1.min.js

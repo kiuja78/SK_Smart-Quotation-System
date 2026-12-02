@@ -38,9 +38,40 @@ async function runTest(browser,blockedImage){
     const image=document.querySelector('#modalImageWrap img');
     return image&&image.complete&&image.naturalWidth>500;
   },undefined,{timeout:45000});
+  if(blockedImage){
+    await page.waitForFunction(()=>/제품.*사진.*준비|제품.*사진.*불러|제품 원본 사진/.test(document.querySelector('#modalImageWrap')?.textContent||''),undefined,{timeout:45000});
+    assert.equal(await page.locator('#modalImageWrap img').count(),0,'Do not export with missing original photo');
+    await page.locator('#closeModal').click();
+    // A silent, photo-free PDF download is no longer accepted.
+    const dialog=page.waitForEvent('dialog',{timeout:45000});
+    await page.locator('#savePdfBtn').click();
+    const d=await dialog;
+    assert.match(d.message(),/제품.*사진/);
+    // The shared dialog handler above dismisses the alert.
+    await context.close();
+    return {blockedImage,rejectedMissingPhoto:true};
+  }
   await page.waitForFunction(()=>window.SKMagicQuoteShare?.files()?.length>0,undefined,{timeout:45000});
-  const status=await page.locator('#imageCopyStatus').innerText();
-  if(blockedImage)assert.match(status,/제품사진|사진/);
+  // The PDF and shared PNG are built from the same canvas. Confirm a real
+  // original image contributes visible (red SK logo) pixels below the header.
+  const hasPhoto=await page.evaluate(async()=>{
+    const file=window.SKMagicQuoteShare.files()[0];
+    const image=await createImageBitmap(file);
+    const canvas=document.createElement('canvas');
+    canvas.width=image.width;canvas.height=image.height;
+    const ctx=canvas.getContext('2d',{willReadFrequently:true});
+    ctx.drawImage(image,0,0);
+    const {data,width,height}=ctx.getImageData(0,0,canvas.width,canvas.height);
+    let red=0;
+    for(let y=Math.floor(height*.37);y<Math.floor(height*.91);y+=2){
+      for(let x=Math.floor(width*.03);x<Math.floor(width*.40);x+=2){
+        const i=(y*width+x)*4;
+        if(data[i]>130&&data[i]>data[i+1]*1.35&&data[i]>data[i+2]*1.35)red++;
+      }
+    }
+    return red>18;
+  });
+  assert.ok(hasPhoto,'Saved PNG must include the original product logo/photo pixels');
   await page.locator('#closeModal').click();
   const downloadPromise=page.waitForEvent('download',{timeout:50000});
   await page.locator('#savePdfBtn').click();
@@ -48,7 +79,7 @@ async function runTest(browser,blockedImage){
   assert.match(download.suggestedFilename(),/\.pdf$/i);
   assert.ok(!fatal,'Browser error: '+fatal);
   await context.close();
-  return {blockedImage,pdf:download.suggestedFilename(),imageGenerated:true};
+  return {blockedImage,pdf:download.suggestedFilename(),imageAndPixelsVerified:true};
 }
 (async()=>{
  const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
