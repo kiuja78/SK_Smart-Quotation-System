@@ -1,6 +1,1035 @@
 {
   "version": 1,
-  "updatedAt": "",
-  "byUrl": {},
-  "byModel": {}
+  "updatedAt": "2026-12-02T07:47:10.980083+00:00",
+  "byUrl": {
+    "https://ebookimage.skmagic.com/images/01light/251001_WPUJAC125SW.png": "assets/product-photos/af77c9cf53736fd9fabdcbb8.png",
+    "https://ebookimage.skmagic.com/images/01mat230/250812_MAT-M230.png": "assets/product-photos/9e51d73589ada121acb1f86c.png",
+    "https://ebookimage.skmagic.com/images/01mat730/250812_MAT-730.png": "assets/product-photos/bc7cc476227e042f976e4344.png",
+    "https://ebookimage.skmagic.com/images/01matfoundation/250812_MATF520,530_1.png": "assets/product-photos/970d5835d5569579ee5f3e9c.png",
+    "https://ebookimage.skmagic.com/images/01mathead/250812_MATH520,530_1.png": "assets/product-photos/5a795bb8aba473f92a3f61f6.png",
+    "https://ebookimage.skmagic.com/images/0801cloud/250731_MAT-SM430R.png": "assets/product-photos/a04c72ce2a00fd99f1107c40.png",
+    "https://ebookimage.skmagic.com/images/260527_wpuiac606s/WPU-IAC606SNM.png": "assets/product-photos/d826e346eb892831a8745aba.png",
+    "https://ebookimage.skmagic.com/images/bidet/241209_BID-S17D.png": "assets/product-photos/9144f6bc95199b9db8443f32.png",
+    "https://ebookimage.skmagic.com/images/psg/250228_PSG_WPU-JAC104SPW.png": "assets/product-photos/411f54d66e4b47380c808585.png",
+    "https://ebookimage.skmagic.com/images/psgacl/250502_ACL-130Z0SKPN.png": "assets/product-photos/1cfee270637c92e1c2d6d870.png",
+    "https://static.skmagic.com/image/goods/G000065042/G000065042_2_480x480.png": "assets/product-photos/a179b089825813e21c74cbf1.png",
+    "https://static.skmagic.com/image/goods/G000065042/G000065042_3_480x480.png": "assets/product-photos/858e6bcbea3156f5cd6d620a.png",
+    "https://static.skmagic.com/image/goods/G000065042/G000065042_4_480x480.png": "assets/product-photos/be29987078052066834ff9c3.png",
+    "https://static.skmagic.com/image/goods/G000065042/G000065042_5_480x480.png": "assets/product-photos/ae00132c7935153577f41a23.png",
+    "https://static.skmagic.com/image/goods/G000065042/G000065042_6_480x480.png": "assets/product-photos/b716db5b294f0ada8725c239.png",
+    "https://static.skmagic.com/image/goods/G000065042/G000065042_7_480x480.png": "assets/product-photos/374e1dc213273c72e4429fe8.png",
+    "https://static.skmagic.com/image/goods/G000065042/G000065042_8_480x480.png": "assets/product-photos/19e6cd8ee4847ae24a11aeaf.png",
+    "https://static.skmagic.com/image/goods/G000065042/G000065042_9_480x480.png": "assets/product-photos/eb4dc7ebbcc31801f5083375.png",
+    "https://static.skmagic.com/image/goods/G000067181/G000067181_3_480x480.png": "assets/product-photos/d4d5e2b20acf0cf99697ebd4.png",
+    "https://static.skmagic.com/image/goods/G000067181/G000067181_4_480x480.png": "assets/product-photos/5ee0c7150ae82d14aab8309c.png",
+    "https://static.skmagic.com/image/goods/G000067181/G000067181_5_480x480.png": "assets/product-photos/c2f20442b8f5097e954fd2b7.png",
+    "https://static.skmagic.com/image/goods/G000067181/G000067181_6_480x480.png": "assets/product-photos/0023036f042908b31b2d567b.png",
+    "https://static.skmagic.com/image/goods/G000067181/G000067181_7_480x480.png": "assets/product-photos/bc06a58c2fba686091ea4c98.png",
+    "https://static.skmagic.com/image/goods/G000067181/G000067181_8_480x480.png": "assets/product-photos/061b1d90653486e68706ca99.png",
+    "https://static.skmagic.com/image/goods/G000067181/G000067181_9_480x480.png": "assets/product-photos/8d0e330cca0e8603aadebf49.png",
+    "https://static.skmagic.com/image/goods/G000067183/G000067183_3_480x480.png": "assets/product-photos/2647fd7096e36a1230234ce5.png",
+    "https://static.skmagic.com/image/goods/G000067183/G000067183_4_480x480.png": "assets/product-photos/e6129502ee5359a19438d5c2.png",
+    "https://static.skmagic.com/image/goods/G000067183/G000067183_5_480x480.png": "assets/product-photos/d7ba757615617513555896dc.png",
+    "https://static.skmagic.com/image/goods/G000067183/G000067183_6_480x480.png": "assets/product-photos/8bc5f4c64b8c9d002ce0a964.png",
+    "https://static.skmagic.com/image/goods/G000067183/G000067183_7_480x480.png": "assets/product-photos/0e84a473746213857de4ad80.png",
+    "https://static.skmagic.com/image/goods/G000067183/G000067183_8_480x480.png": "assets/product-photos/4cf7dab597c89169b34e2e85.png",
+    "https://static.skmagic.com/image/goods/G000067183/G000067183_9_480x480.png": "assets/product-photos/2bbfb219b939f07502014470.png",
+    "https://static.skmagic.com/image/goods/G000067187/G000067187_3_480x480.png": "assets/product-photos/905597927ad01cc00f05f31b.png",
+    "https://static.skmagic.com/image/goods/G000067187/G000067187_4_480x480.png": "assets/product-photos/e2005f891149cc291b80a633.png",
+    "https://static.skmagic.com/image/goods/G000067187/G000067187_5_480x480.png": "assets/product-photos/bed9e3c4f15c6c4987d688f4.png",
+    "https://static.skmagic.com/image/goods/G000067187/G000067187_6_480x480.png": "assets/product-photos/5c510d0ef095206a169d9f6f.png",
+    "https://static.skmagic.com/image/goods/G000067187/G000067187_7_480x480.png": "assets/product-photos/ad0ce4310fc25dc386e13f80.png",
+    "https://static.skmagic.com/image/goods/G000067187/G000067187_8_480x480.png": "assets/product-photos/6a46d0f0370d182f73294aca.png",
+    "https://static.skmagic.com/image/goods/G000067187/G000067187_9_480x480.png": "assets/product-photos/57fe32d2b3a315d849d99949.png",
+    "https://static.skmagic.com/image/goods/G000068823/G000068823_2_480x480.png": "assets/product-photos/cf5247f5fd3b0543df84f915.png",
+    "https://static.skmagic.com/image/goods/G000068823/G000068823_3_480x480.png": "assets/product-photos/8f04a79b25216601e497a463.png",
+    "https://static.skmagic.com/image/goods/G000068823/G000068823_4_480x480.png": "assets/product-photos/187de82143ea1459c9ce6fc7.png",
+    "https://static.skmagic.com/image/goods/G000068823/G000068823_5_480x480.png": "assets/product-photos/c0fe0c54ab40b4217f3e6f23.png",
+    "https://static.skmagic.com/image/goods/G000068823/G000068823_6_480x480.png": "assets/product-photos/183427000019a9d7929f7c0e.png",
+    "https://static.skmagic.com/image/goods/G000068823/G000068823_7_480x480.png": "assets/product-photos/a349b7dd29d81105cd496dc6.png",
+    "https://static.skmagic.com/image/goods/G000068823/G000068823_8_480x480.png": "assets/product-photos/1980dfc4e64ee0f69a9c0442.png",
+    "https://static.skmagic.com/image/goods/G000068823/G000068823_9_480x480.png": "assets/product-photos/f66acd839f287ed134c820a6.png",
+    "https://static.skmagic.com/image/goods/G000069032/G000069032_2_480x480.png": "assets/product-photos/526c2e38bac1b5616e8af11c.png",
+    "https://static.skmagic.com/image/goods/G000069032/G000069032_3_480x480.png": "assets/product-photos/d895346553cacba7421e3f08.png",
+    "https://static.skmagic.com/image/goods/G000069032/G000069032_4_480x480.png": "assets/product-photos/257b47f641df91a2f1fea22e.png",
+    "https://static.skmagic.com/image/goods/G000069032/G000069032_5_480x480.png": "assets/product-photos/77dd1774443f1ca7eb763013.png",
+    "https://static.skmagic.com/image/goods/G000069032/G000069032_6_480x480.png": "assets/product-photos/c32b6febdf33b8d7d862f84c.png",
+    "https://static.skmagic.com/image/goods/G000069032/G000069032_7_480x480.png": "assets/product-photos/439eefd9736748eab99f1095.png",
+    "https://static.skmagic.com/image/goods/G000069032/G000069032_8_480x480.png": "assets/product-photos/73380f337f72b6b9c77730df.png",
+    "https://static.skmagic.com/image/goods/G000069032/G000069032_9_480x480.png": "assets/product-photos/bbcbc8e391ad9dca2dba8777.png",
+    "https://static.skmagic.com/image/goods/G000069041/G000069041_2_480x480.png": "assets/product-photos/838de75bf1f1b7a014cce249.png",
+    "https://static.skmagic.com/image/goods/G000069136/G000069136_2_480x480.png": "assets/product-photos/c18e859a6aa2b795f0b97ba5.png",
+    "https://static.skmagic.com/image/goods/G000069136/G000069136_3_480x480.png": "assets/product-photos/07d883d1468cbc37488090a2.png",
+    "https://static.skmagic.com/image/goods/G000069136/G000069136_4_480x480.png": "assets/product-photos/057cdf2828a195829c870b23.png",
+    "https://static.skmagic.com/image/goods/G000069136/G000069136_5_480x480.png": "assets/product-photos/b6c96709bb804e6b78c87b06.png",
+    "https://static.skmagic.com/image/goods/G000069136/G000069136_6_480x480.png": "assets/product-photos/596865487cb4f52cc11ad073.png",
+    "https://static.skmagic.com/image/goods/G000069136/G000069136_7_480x480.png": "assets/product-photos/5634ccd31905184c1e53f895.png",
+    "https://static.skmagic.com/image/goods/G000069136/G000069136_8_480x480.png": "assets/product-photos/2f21b9a0b0cdad9e23904f18.png",
+    "https://static.skmagic.com/image/goods/G000069136/G000069136_9_480x480.png": "assets/product-photos/7bdd4fae8169c5e4805aff58.png",
+    "https://static.skmagic.com/image/goods/G000069142/G000069142_2_480x480.png": "assets/product-photos/9075d92ae2bebf398779e1ea.png",
+    "https://static.skmagic.com/image/goods/G000069142/G000069142_3_480x480.png": "assets/product-photos/d9c5804b9b3935e30ed4544a.png",
+    "https://static.skmagic.com/image/goods/G000069142/G000069142_4_480x480.png": "assets/product-photos/126e2fc496ff8c121fc07c08.png",
+    "https://static.skmagic.com/image/goods/G000069142/G000069142_5_480x480.png": "assets/product-photos/94bba33beca1248b3d9d8bfb.png",
+    "https://static.skmagic.com/image/goods/G000069142/G000069142_6_480x480.png": "assets/product-photos/bd1ea4a33be715e55305ac12.png",
+    "https://static.skmagic.com/image/goods/G000069142/G000069142_7_480x480.png": "assets/product-photos/79a2b9eb99bce04f75bf9a24.png",
+    "https://static.skmagic.com/image/goods/G000069142/G000069142_8_480x480.png": "assets/product-photos/8f6e596e78416c6d4926177f.png",
+    "https://static.skmagic.com/image/goods/G000069303/G000069303_10_480x480.png": "assets/product-photos/1667b64aba6ed08874c9ae44.png",
+    "https://static.skmagic.com/image/goods/G000069304/G000069304_10_480x480.png": "assets/product-photos/f69e8fa17961cf4bb1eaf197.png",
+    "https://static.skmagic.com/image/goods/G000069305/G000069305_2_480x480.png": "assets/product-photos/5bffee791281709786a71efd.png",
+    "https://static.skmagic.com/image/goods/G000069306/G000069306_2_480x480.png": "assets/product-photos/596ab76169f56580c1bf7c39.png",
+    "https://static.skmagic.com/image/goods/G000069306/G000069306_3_480x480.png": "assets/product-photos/a0387eb5cee93f6363ae70b4.png",
+    "https://static.skmagic.com/image/goods/G000069306/G000069306_4_480x480.png": "assets/product-photos/207cac1ba955e6237b94faf6.png",
+    "https://static.skmagic.com/image/goods/G000069306/G000069306_5_480x480.png": "assets/product-photos/63003c8ce06e3949b33abdab.png",
+    "https://static.skmagic.com/image/goods/G000069306/G000069306_6_480x480.png": "assets/product-photos/b80f7200f71fae5f834f8024.png",
+    "https://static.skmagic.com/image/goods/G000069306/G000069306_7_480x480.png": "assets/product-photos/07f27601df78798729ea3bee.png",
+    "https://static.skmagic.com/image/goods/G000069306/G000069306_8_480x480.png": "assets/product-photos/8a4d4c4102606860a21334c4.png",
+    "https://static.skmagic.com/image/goods/G000069306/G000069306_9_480x480.png": "assets/product-photos/2c743f6c2e1315d77acaeecb.png",
+    "https://static.skmagic.com/image/goods/G000069343/G000069343_2_480x480.png": "assets/product-photos/8f56c8e8ebf96e4c89c642a7.png",
+    "https://static.skmagic.com/image/goods/G000069343/G000069343_3_480x480.png": "assets/product-photos/9430b30164741b44a05ecfb6.png",
+    "https://static.skmagic.com/image/goods/G000069343/G000069343_4_480x480.png": "assets/product-photos/2561be9b65786594497dc5b1.png",
+    "https://static.skmagic.com/image/goods/G000069343/G000069343_5_480x480.png": "assets/product-photos/35662ddcdd4642d94d6cce2f.png",
+    "https://static.skmagic.com/image/goods/G000069343/G000069343_6_480x480.png": "assets/product-photos/105288e0a6580312b305fae8.png",
+    "https://static.skmagic.com/image/goods/G000069343/G000069343_7_480x480.png": "assets/product-photos/fd750a4e5f085c68ad0a26bc.png",
+    "https://static.skmagic.com/image/goods/G000069343/G000069343_8_480x480.png": "assets/product-photos/c264cf0ae37bf19740d846e1.png",
+    "https://static.skmagic.com/image/goods/G000069343/G000069343_9_480x480.png": "assets/product-photos/904895bc8d51cbfa9fa61d67.png",
+    "https://static.skmagic.com/image/goods/G000069361/G000069361_2_480x480.png": "assets/product-photos/8890ad13b259d056410c80ca.png",
+    "https://static.skmagic.com/image/goods/G000069361/G000069361_3_480x480.png": "assets/product-photos/4dabb7fc49a4517f142c7d96.png",
+    "https://static.skmagic.com/image/goods/G000069361/G000069361_4_480x480.png": "assets/product-photos/56b6ed6ba88989cb8fa7b6bb.png",
+    "https://static.skmagic.com/image/goods/G000069361/G000069361_5_480x480.png": "assets/product-photos/54eb17ecf6dbb0b5f1934696.png",
+    "https://static.skmagic.com/image/goods/G000069361/G000069361_6_480x480.png": "assets/product-photos/838fe829e6c76234c090e16e.png",
+    "https://static.skmagic.com/image/goods/G000069361/G000069361_7_480x480.png": "assets/product-photos/2481fc2249806fc2e66fd171.png",
+    "https://static.skmagic.com/image/goods/G000069361/G000069361_8_480x480.png": "assets/product-photos/7ec55f79360a30bc147d0751.png",
+    "https://static.skmagic.com/image/goods/G000069361/G000069361_9_480x480.png": "assets/product-photos/c168c0e9bda31dec886dde27.png",
+    "https://static.skmagic.com/image/goods/G000069382/G000069382_2_480x480.png": "assets/product-photos/41a9ce951942ea5b4de2bb4d.png",
+    "https://static.skmagic.com/image/goods/G000069382/G000069382_3_480x480.png": "assets/product-photos/c59f76a0bc83a846a593bd1b.png",
+    "https://static.skmagic.com/image/goods/G000069382/G000069382_4_480x480.png": "assets/product-photos/450854eca76d4a694ac339d9.png",
+    "https://static.skmagic.com/image/goods/G000069382/G000069382_5_480x480.png": "assets/product-photos/b3aa81fdffbfaade27b6e3f3.png",
+    "https://static.skmagic.com/image/goods/G000069382/G000069382_6_480x480.png": "assets/product-photos/868e8f3dbf40320079403b56.png",
+    "https://static.skmagic.com/image/goods/G000069382/G000069382_7_480x480.png": "assets/product-photos/27d5d83e24a9405a0270d826.png",
+    "https://static.skmagic.com/image/goods/G000069382/G000069382_8_480x480.png": "assets/product-photos/b6e0c8db0405ead0f6a34946.png",
+    "https://static.skmagic.com/image/goods/G000069382/G000069382_9_480x480.png": "assets/product-photos/1f22076b44d492c9f59614fc.png",
+    "https://static.skmagic.com/image/goods/G000069422/G000069422_2_480x480.png": "assets/product-photos/b5fed90e7f858a13c00ea6c4.png",
+    "https://static.skmagic.com/image/goods/G000069422/G000069422_3_480x480.png": "assets/product-photos/dd244607cd4e066aed4bc30d.png",
+    "https://static.skmagic.com/image/goods/G000069422/G000069422_4_480x480.png": "assets/product-photos/5aa17dbce0509001d68ded0c.png",
+    "https://static.skmagic.com/image/goods/G000069422/G000069422_5_480x480.png": "assets/product-photos/3574590729940aabcac05e02.png",
+    "https://static.skmagic.com/image/goods/G000069422/G000069422_6_480x480.png": "assets/product-photos/ac03714581a38533f2ba81e5.png",
+    "https://static.skmagic.com/image/goods/G000069422/G000069422_7_480x480.png": "assets/product-photos/f289d3cb204375bc2e496cae.png",
+    "https://static.skmagic.com/image/goods/G000069422/G000069422_8_480x480.png": "assets/product-photos/4344a04f43942952f8062e9a.png",
+    "https://static.skmagic.com/image/goods/G000069422/G000069422_9_480x480.png": "assets/product-photos/9e825ea681bb891f689e4a66.png",
+    "https://static.skmagic.com/image/goods/G000069433/G000069433_2_480x480.png": "assets/product-photos/41ebac207532b17b0ab25835.png",
+    "https://static.skmagic.com/image/goods/G000069433/G000069433_3_480x480.png": "assets/product-photos/2937666f2f93ae7fca406bc9.png",
+    "https://static.skmagic.com/image/goods/G000069433/G000069433_4_480x480.png": "assets/product-photos/cc96db755dd44b08a5e0bdb5.png",
+    "https://static.skmagic.com/image/goods/G000069433/G000069433_5_480x480.png": "assets/product-photos/42ba434aa468fbf36de8852c.png",
+    "https://static.skmagic.com/image/goods/G000069433/G000069433_6_480x480.png": "assets/product-photos/65ba4e6218b7b1b9e4dc86f0.png",
+    "https://static.skmagic.com/image/goods/G000069433/G000069433_7_480x480.png": "assets/product-photos/06f62d010233c1dfe92d976e.png",
+    "https://static.skmagic.com/image/goods/G000069526/G000069526_2_480x480.png": "assets/product-photos/3ad4c6e65c9f6846b0126464.png",
+    "https://static.skmagic.com/image/goods/G000069526/G000069526_3_480x480.png": "assets/product-photos/51113f2252f9cb18b6c151dd.png",
+    "https://static.skmagic.com/image/goods/G000069526/G000069526_4_480x480.png": "assets/product-photos/596fe1e213a426c18377252b.png",
+    "https://static.skmagic.com/image/goods/G000069526/G000069526_5_480x480.png": "assets/product-photos/04c257ab05a00e15426933ed.png",
+    "https://static.skmagic.com/image/goods/G000069526/G000069526_6_480x480.png": "assets/product-photos/0ce9ad7d2c414988c4bccb61.png",
+    "https://static.skmagic.com/image/goods/G000069526/G000069526_7_480x480.png": "assets/product-photos/92384e81cc0fdb23fb459570.png",
+    "https://static.skmagic.com/image/goods/G000069526/G000069526_8_480x480.png": "assets/product-photos/f3ad8d0f9b8d3c4ae4617156.png",
+    "https://static.skmagic.com/image/goods/G000069526/G000069526_9_480x480.png": "assets/product-photos/e2ce882a448c47e3e046fedc.png",
+    "https://static.skmagic.com/image/goods/G000069681/G000069681_2_480x480.png": "assets/product-photos/b3e5a9aa7b8feab77e582f14.png",
+    "https://static.skmagic.com/image/goods/G000069681/G000069681_3_480x480.png": "assets/product-photos/8cba1090fcb091fce3d18df8.png",
+    "https://static.skmagic.com/image/goods/G000069681/G000069681_4_480x480.png": "assets/product-photos/d5b6d9dda42eb1e567fb949d.png",
+    "https://static.skmagic.com/image/goods/G000069681/G000069681_5_480x480.png": "assets/product-photos/90604c019a7323b49e992b4a.png",
+    "https://static.skmagic.com/image/goods/G000069681/G000069681_6_480x480.png": "assets/product-photos/7aa2f1c456965602fbea7051.png",
+    "https://static.skmagic.com/image/goods/G000069681/G000069681_7_480x480.png": "assets/product-photos/3f0699e43a53563758d807d5.png",
+    "https://static.skmagic.com/image/goods/G000069681/G000069681_8_480x480.png": "assets/product-photos/efeafdb827e91cf166fa0d7a.png",
+    "https://static.skmagic.com/image/goods/G000069681/G000069681_9_480x480.png": "assets/product-photos/997152c66ed45771a91d6e50.png",
+    "https://static.skmagic.com/image/goods/G000069682/G000069682_2_480x480.png": "assets/product-photos/97b872c4f26a5dd318dfb82f.png",
+    "https://static.skmagic.com/image/goods/G000069682/G000069682_3_480x480.png": "assets/product-photos/0b0a51dbb2b286e27263d469.png",
+    "https://static.skmagic.com/image/goods/G000069682/G000069682_4_480x480.png": "assets/product-photos/7eec6da24ad55ffcc56940da.png",
+    "https://static.skmagic.com/image/goods/G000069682/G000069682_5_480x480.png": "assets/product-photos/14e7c7017f7a2dfb7e984cc0.png",
+    "https://static.skmagic.com/image/goods/G000069682/G000069682_6_480x480.png": "assets/product-photos/fb4db9276ea67b42cd70e87a.png",
+    "https://static.skmagic.com/image/goods/G000069844/G000069844_2_480x480.png": "assets/product-photos/18f9435123787f3e82b9c344.png",
+    "https://static.skmagic.com/image/goods/G000069844/G000069844_3_480x480.png": "assets/product-photos/6b89bdd5b9f0c4ba3eacb7ad.png",
+    "https://static.skmagic.com/image/goods/G000069844/G000069844_4_480x480.png": "assets/product-photos/10960515235defe22fd6946c.png",
+    "https://static.skmagic.com/image/goods/G000069844/G000069844_5_480x480.png": "assets/product-photos/24b5c4554de41e0f6b0d70b2.png",
+    "https://static.skmagic.com/image/goods/G000069844/G000069844_6_480x480.png": "assets/product-photos/8551d27f008368aadd97a093.png",
+    "https://static.skmagic.com/image/goods/G000069844/G000069844_7_480x480.png": "assets/product-photos/b4c5ef824a6f6bc537cec7fa.png",
+    "https://static.skmagic.com/image/goods/G000069844/G000069844_8_480x480.png": "assets/product-photos/7b941cecb6fc083ecde3c303.png",
+    "https://static.skmagic.com/image/goods/G000069844/G000069844_9_480x480.png": "assets/product-photos/95c0b7c49cb68cad861de74d.png",
+    "https://static.skmagic.com/image/goods/G000069847/G000069847_2_480x480.png": "assets/product-photos/4d3d49019ef265c0145fc97c.png",
+    "https://static.skmagic.com/image/goods/G000069847/G000069847_3_480x480.png": "assets/product-photos/84f7b177ee14d327abeaeb58.png",
+    "https://static.skmagic.com/image/goods/G000069847/G000069847_4_480x480.png": "assets/product-photos/7faae53f691c6973739ddd19.png",
+    "https://static.skmagic.com/image/goods/G000069847/G000069847_5_480x480.png": "assets/product-photos/b88b98681dfc00dfdc918b6d.png",
+    "https://static.skmagic.com/image/goods/G000069847/G000069847_6_480x480.png": "assets/product-photos/d34f415c5c2dbb597e41b22f.png",
+    "https://static.skmagic.com/image/goods/G000069847/G000069847_7_480x480.png": "assets/product-photos/78b78f36ab6120924f9bf710.png",
+    "https://static.skmagic.com/image/goods/G000069847/G000069847_8_480x480.png": "assets/product-photos/0a182c0f3b371d8c3ac2fc1c.png",
+    "https://static.skmagic.com/image/goods/G000069847/G000069847_9_480x480.png": "assets/product-photos/5500d9f12f6b3c03721ffc90.png",
+    "https://static.skmagic.com/image/goods/G000069986/G000069986_2_480x480.png": "assets/product-photos/4e43983471526d322716fc9f.png",
+    "https://static.skmagic.com/image/goods/G000069986/G000069986_3_480x480.png": "assets/product-photos/2bc4f08369e55d701c2f1fa3.png",
+    "https://static.skmagic.com/image/goods/G000069986/G000069986_4_480x480.png": "assets/product-photos/bf8045538a5f734ea167a1a9.png",
+    "https://static.skmagic.com/image/goods/G000069986/G000069986_5_480x480.png": "assets/product-photos/97da8c3914e1df5858bd3aa2.png",
+    "https://static.skmagic.com/image/goods/G000069986/G000069986_6_480x480.png": "assets/product-photos/10fb70d133b709ee6bc87e42.png",
+    "https://static.skmagic.com/image/goods/G000069986/G000069986_7_480x480.png": "assets/product-photos/fea993311d6eb28174544881.png",
+    "https://static.skmagic.com/image/goods/G000069986/G000069986_8_480x480.png": "assets/product-photos/40f9707d038651e4d4cb5440.png",
+    "https://static.skmagic.com/image/goods/G000069986/G000069986_9_480x480.png": "assets/product-photos/189fbb34afc259c92d43187a.png",
+    "https://static.skmagic.com/image/goods/G000070006/G000070006_2_480x480.png": "assets/product-photos/14fcbfd639e01f9f20a63f7a.png",
+    "https://static.skmagic.com/image/goods/G000070006/G000070006_3_480x480.png": "assets/product-photos/5975dc41e3f8939287f96d4a.png",
+    "https://static.skmagic.com/image/goods/G000070006/G000070006_4_480x480.png": "assets/product-photos/95af4402cc89606be50bb024.png",
+    "https://static.skmagic.com/image/goods/G000070006/G000070006_5_480x480.png": "assets/product-photos/11175714022a55739a2b549e.png",
+    "https://static.skmagic.com/image/goods/G000070006/G000070006_6_480x480.png": "assets/product-photos/5e21bb4962b09ef6311eb2a3.png",
+    "https://static.skmagic.com/image/goods/G000070006/G000070006_7_480x480.png": "assets/product-photos/848f4f9d25f4d23b5cf0aeb6.png",
+    "https://static.skmagic.com/image/goods/G000070006/G000070006_8_480x480.png": "assets/product-photos/42c67916a1fa187aacac7b19.png",
+    "https://static.skmagic.com/image/goods/G000070006/G000070006_9_480x480.png": "assets/product-photos/cb2ec7d20e67d21e5b2221d6.png",
+    "https://static.skmagic.com/image/goods/G000070014/G000070014_2_480x480.png": "assets/product-photos/189480b7b9b7512fcbed3376.png",
+    "https://static.skmagic.com/image/goods/G000070014/G000070014_3_480x480.png": "assets/product-photos/9861a5d0bb3f3f6c3ef25735.png",
+    "https://static.skmagic.com/image/goods/G000070014/G000070014_4_480x480.png": "assets/product-photos/bf5cbf6e54f3a62af1249bca.png",
+    "https://static.skmagic.com/image/goods/G000070014/G000070014_5_480x480.png": "assets/product-photos/ae6bb153506d3c587bca76c2.png",
+    "https://static.skmagic.com/image/goods/G000070014/G000070014_6_480x480.png": "assets/product-photos/72cfdc0e1a0aff27f32c8c8b.png",
+    "https://static.skmagic.com/image/goods/G000070014/G000070014_7_480x480.png": "assets/product-photos/008196bee2fd23a8d8e2e8f0.png",
+    "https://static.skmagic.com/image/goods/G000070014/G000070014_8_480x480.png": "assets/product-photos/d3ba30895d0b672106c031fe.png",
+    "https://static.skmagic.com/image/goods/G000070014/G000070014_9_480x480.png": "assets/product-photos/a3d2e74e8acc49959a61aff8.png",
+    "https://static.skmagic.com/image/goods/G000070016/G000070016_2_480x480.png": "assets/product-photos/499d31bf7648e2c123636532.png",
+    "https://static.skmagic.com/image/goods/G000070016/G000070016_3_480x480.png": "assets/product-photos/524567a94a28debb57544611.png",
+    "https://static.skmagic.com/image/goods/G000070016/G000070016_4_480x480.png": "assets/product-photos/f97270513094450886bfa6a0.png",
+    "https://static.skmagic.com/image/goods/G000070016/G000070016_5_480x480.png": "assets/product-photos/aa3e2d8b17534c94673b9451.png",
+    "https://static.skmagic.com/image/goods/G000070016/G000070016_6_480x480.png": "assets/product-photos/14a551efdf9267d8eeb75252.png",
+    "https://static.skmagic.com/image/goods/G000070016/G000070016_7_480x480.png": "assets/product-photos/eda00af678511361e5de0bbd.png",
+    "https://static.skmagic.com/image/goods/G000070016/G000070016_8_480x480.png": "assets/product-photos/a5c36dfef6782f7a97ae1f6e.png",
+    "https://static.skmagic.com/image/goods/G000070016/G000070016_9_480x480.png": "assets/product-photos/669c89a3cd94d4621c0dcdd1.png",
+    "https://static.skmagic.com/image/goods/G000070085/G000070085_2_480x480.png": "assets/product-photos/f262123e0f5dc0124d73c665.png",
+    "https://static.skmagic.com/image/goods/G000070085/G000070085_3_480x480.png": "assets/product-photos/8ae745c7bc97596020ef2e47.png",
+    "https://static.skmagic.com/image/goods/G000070085/G000070085_4_480x480.png": "assets/product-photos/15e87799e520b675ca0e86b4.png",
+    "https://static.skmagic.com/image/goods/G000070085/G000070085_5_480x480.png": "assets/product-photos/d6683259f9b64d4e492ce271.png",
+    "https://static.skmagic.com/image/goods/G000070085/G000070085_6_480x480.png": "assets/product-photos/6f311099459d19a970786690.png",
+    "https://static.skmagic.com/image/goods/G000070085/G000070085_7_480x480.png": "assets/product-photos/7f360b7700ca215eafd4db2d.png",
+    "https://static.skmagic.com/image/goods/G000070085/G000070085_8_480x480.png": "assets/product-photos/eb17f396ddf537fd0d8b2310.png",
+    "https://static.skmagic.com/image/goods/G000070085/G000070085_9_480x480.png": "assets/product-photos/a3387fd10327dfe799f1612a.png",
+    "https://static.skmagic.com/image/goods/G000070092/G000070092_2_480x480.png": "assets/product-photos/02031c2139b00b9365c640c4.png",
+    "https://static.skmagic.com/image/goods/G000070092/G000070092_3_480x480.png": "assets/product-photos/9a0a1d25eab0bb0280a7b10d.png",
+    "https://static.skmagic.com/image/goods/G000070092/G000070092_4_480x480.png": "assets/product-photos/8fda1cdeabb8c990614b074f.png",
+    "https://static.skmagic.com/image/goods/G000070092/G000070092_5_480x480.png": "assets/product-photos/373d4ccc68c8ce084742f2b5.png",
+    "https://static.skmagic.com/image/goods/G000070092/G000070092_6_480x480.png": "assets/product-photos/4d875f05ed41356268611016.png",
+    "https://static.skmagic.com/image/goods/G000070092/G000070092_7_480x480.png": "assets/product-photos/a52c5c02e6a26a61ce372cb0.png",
+    "https://static.skmagic.com/image/goods/G000070092/G000070092_8_480x480.png": "assets/product-photos/c36c30e96d0522105dc9abf0.png"
+  },
+  "byModel": {
+    "2026-10|ACL-130Z0SKPN": [
+      "assets/product-photos/1cfee270637c92e1c2d6d870.png",
+      "assets/product-photos/8f56c8e8ebf96e4c89c642a7.png",
+      "assets/product-photos/9430b30164741b44a05ecfb6.png",
+      "assets/product-photos/2561be9b65786594497dc5b1.png",
+      "assets/product-photos/35662ddcdd4642d94d6cce2f.png",
+      "assets/product-photos/105288e0a6580312b305fae8.png",
+      "assets/product-photos/fd750a4e5f085c68ad0a26bc.png",
+      "assets/product-photos/c264cf0ae37bf19740d846e1.png",
+      "assets/product-photos/904895bc8d51cbfa9fa61d67.png"
+    ],
+    "2026-10|ACL-15C1A": [
+      "assets/product-photos/b3e5a9aa7b8feab77e582f14.png",
+      "assets/product-photos/8cba1090fcb091fce3d18df8.png",
+      "assets/product-photos/d5b6d9dda42eb1e567fb949d.png",
+      "assets/product-photos/90604c019a7323b49e992b4a.png",
+      "assets/product-photos/7aa2f1c456965602fbea7051.png",
+      "assets/product-photos/3f0699e43a53563758d807d5.png",
+      "assets/product-photos/efeafdb827e91cf166fa0d7a.png",
+      "assets/product-photos/997152c66ed45771a91d6e50.png"
+    ],
+    "2026-10|ACL-16C2A": [
+      "assets/product-photos/905597927ad01cc00f05f31b.png",
+      "assets/product-photos/e2005f891149cc291b80a633.png",
+      "assets/product-photos/bed9e3c4f15c6c4987d688f4.png",
+      "assets/product-photos/5c510d0ef095206a169d9f6f.png",
+      "assets/product-photos/ad0ce4310fc25dc386e13f80.png",
+      "assets/product-photos/6a46d0f0370d182f73294aca.png",
+      "assets/product-photos/57fe32d2b3a315d849d99949.png"
+    ],
+    "2026-10|ACL-20C1A": [
+      "assets/product-photos/97b872c4f26a5dd318dfb82f.png",
+      "assets/product-photos/0b0a51dbb2b286e27263d469.png",
+      "assets/product-photos/7eec6da24ad55ffcc56940da.png",
+      "assets/product-photos/14e7c7017f7a2dfb7e984cc0.png",
+      "assets/product-photos/fb4db9276ea67b42cd70e87a.png"
+    ],
+    "2026-10|ACL-22C": [
+      "assets/product-photos/9075d92ae2bebf398779e1ea.png",
+      "assets/product-photos/d9c5804b9b3935e30ed4544a.png",
+      "assets/product-photos/126e2fc496ff8c121fc07c08.png",
+      "assets/product-photos/94bba33beca1248b3d9d8bfb.png",
+      "assets/product-photos/bd1ea4a33be715e55305ac12.png",
+      "assets/product-photos/79a2b9eb99bce04f75bf9a24.png",
+      "assets/product-photos/8f6e596e78416c6d4926177f.png"
+    ],
+    "2026-10|ACL-22C2A": [
+      "assets/product-photos/2647fd7096e36a1230234ce5.png",
+      "assets/product-photos/e6129502ee5359a19438d5c2.png",
+      "assets/product-photos/d7ba757615617513555896dc.png",
+      "assets/product-photos/8bc5f4c64b8c9d002ce0a964.png",
+      "assets/product-photos/0e84a473746213857de4ad80.png",
+      "assets/product-photos/4cf7dab597c89169b34e2e85.png",
+      "assets/product-photos/2bbfb219b939f07502014470.png"
+    ],
+    "2026-10|ACL-22P1C": [
+      "assets/product-photos/d4d5e2b20acf0cf99697ebd4.png",
+      "assets/product-photos/5ee0c7150ae82d14aab8309c.png",
+      "assets/product-photos/c2f20442b8f5097e954fd2b7.png",
+      "assets/product-photos/0023036f042908b31b2d567b.png",
+      "assets/product-photos/bc06a58c2fba686091ea4c98.png",
+      "assets/product-photos/061b1d90653486e68706ca99.png",
+      "assets/product-photos/8d0e330cca0e8603aadebf49.png"
+    ],
+    "2026-10|BID-F17D": [
+      "assets/product-photos/838de75bf1f1b7a014cce249.png"
+    ],
+    "2026-10|BID-F17DWW": [
+      "assets/product-photos/c18e859a6aa2b795f0b97ba5.png",
+      "assets/product-photos/07d883d1468cbc37488090a2.png",
+      "assets/product-photos/057cdf2828a195829c870b23.png",
+      "assets/product-photos/b6c96709bb804e6b78c87b06.png",
+      "assets/product-photos/596865487cb4f52cc11ad073.png",
+      "assets/product-photos/5634ccd31905184c1e53f895.png",
+      "assets/product-photos/2f21b9a0b0cdad9e23904f18.png",
+      "assets/product-photos/7bdd4fae8169c5e4805aff58.png"
+    ],
+    "2026-10|BID-S17D": [
+      "assets/product-photos/9144f6bc95199b9db8443f32.png",
+      "assets/product-photos/526c2e38bac1b5616e8af11c.png",
+      "assets/product-photos/d895346553cacba7421e3f08.png",
+      "assets/product-photos/257b47f641df91a2f1fea22e.png",
+      "assets/product-photos/77dd1774443f1ca7eb763013.png",
+      "assets/product-photos/c32b6febdf33b8d7d862f84c.png",
+      "assets/product-photos/439eefd9736748eab99f1095.png",
+      "assets/product-photos/73380f337f72b6b9c77730df.png",
+      "assets/product-photos/bbcbc8e391ad9dca2dba8777.png"
+    ],
+    "2026-10|MAT-SF520": [
+      "assets/product-photos/970d5835d5569579ee5f3e9c.png"
+    ],
+    "2026-10|MAT-SF530": [
+      "assets/product-photos/970d5835d5569579ee5f3e9c.png"
+    ],
+    "2026-10|MAT-SH520": [
+      "assets/product-photos/5a795bb8aba473f92a3f61f6.png",
+      "assets/product-photos/41ebac207532b17b0ab25835.png",
+      "assets/product-photos/2937666f2f93ae7fca406bc9.png",
+      "assets/product-photos/cc96db755dd44b08a5e0bdb5.png",
+      "assets/product-photos/42ba434aa468fbf36de8852c.png",
+      "assets/product-photos/65ba4e6218b7b1b9e4dc86f0.png",
+      "assets/product-photos/06f62d010233c1dfe92d976e.png"
+    ],
+    "2026-10|MAT-SH530": [
+      "assets/product-photos/5a795bb8aba473f92a3f61f6.png",
+      "assets/product-photos/41ebac207532b17b0ab25835.png",
+      "assets/product-photos/2937666f2f93ae7fca406bc9.png",
+      "assets/product-photos/cc96db755dd44b08a5e0bdb5.png",
+      "assets/product-photos/42ba434aa468fbf36de8852c.png",
+      "assets/product-photos/65ba4e6218b7b1b9e4dc86f0.png",
+      "assets/product-photos/06f62d010233c1dfe92d976e.png"
+    ],
+    "2026-10|MAT-SM230": [
+      "assets/product-photos/9e51d73589ada121acb1f86c.png",
+      "assets/product-photos/b5fed90e7f858a13c00ea6c4.png",
+      "assets/product-photos/dd244607cd4e066aed4bc30d.png",
+      "assets/product-photos/5aa17dbce0509001d68ded0c.png",
+      "assets/product-photos/3574590729940aabcac05e02.png",
+      "assets/product-photos/ac03714581a38533f2ba81e5.png",
+      "assets/product-photos/f289d3cb204375bc2e496cae.png",
+      "assets/product-photos/4344a04f43942952f8062e9a.png",
+      "assets/product-photos/9e825ea681bb891f689e4a66.png"
+    ],
+    "2026-10|MAT-SM430": [
+      "assets/product-photos/a04c72ce2a00fd99f1107c40.png"
+    ],
+    "2026-10|MAT-SM730": [
+      "assets/product-photos/bc7cc476227e042f976e4344.png"
+    ],
+    "2026-10|WPU-B610F": [
+      "assets/product-photos/a179b089825813e21c74cbf1.png",
+      "assets/product-photos/858e6bcbea3156f5cd6d620a.png",
+      "assets/product-photos/be29987078052066834ff9c3.png",
+      "assets/product-photos/ae00132c7935153577f41a23.png",
+      "assets/product-photos/b716db5b294f0ada8725c239.png",
+      "assets/product-photos/374e1dc213273c72e4429fe8.png",
+      "assets/product-photos/19e6cd8ee4847ae24a11aeaf.png",
+      "assets/product-photos/eb4dc7ebbcc31801f5083375.png"
+    ],
+    "2026-10|WPU-B700F (NANO)": [
+      "assets/product-photos/8890ad13b259d056410c80ca.png",
+      "assets/product-photos/4dabb7fc49a4517f142c7d96.png",
+      "assets/product-photos/56b6ed6ba88989cb8fa7b6bb.png",
+      "assets/product-photos/54eb17ecf6dbb0b5f1934696.png",
+      "assets/product-photos/838fe829e6c76234c090e16e.png",
+      "assets/product-photos/2481fc2249806fc2e66fd171.png",
+      "assets/product-photos/7ec55f79360a30bc147d0751.png",
+      "assets/product-photos/c168c0e9bda31dec886dde27.png"
+    ],
+    "2026-10|WPU-IAC425": [
+      "assets/product-photos/f262123e0f5dc0124d73c665.png",
+      "assets/product-photos/8ae745c7bc97596020ef2e47.png",
+      "assets/product-photos/15e87799e520b675ca0e86b4.png",
+      "assets/product-photos/d6683259f9b64d4e492ce271.png",
+      "assets/product-photos/6f311099459d19a970786690.png",
+      "assets/product-photos/7f360b7700ca215eafd4db2d.png",
+      "assets/product-photos/eb17f396ddf537fd0d8b2310.png",
+      "assets/product-photos/a3387fd10327dfe799f1612a.png"
+    ],
+    "2026-10|WPU-IAC506": [
+      "assets/product-photos/4d3d49019ef265c0145fc97c.png",
+      "assets/product-photos/84f7b177ee14d327abeaeb58.png",
+      "assets/product-photos/7faae53f691c6973739ddd19.png",
+      "assets/product-photos/b88b98681dfc00dfdc918b6d.png",
+      "assets/product-photos/d34f415c5c2dbb597e41b22f.png",
+      "assets/product-photos/78b78f36ab6120924f9bf710.png",
+      "assets/product-photos/0a182c0f3b371d8c3ac2fc1c.png",
+      "assets/product-photos/5500d9f12f6b3c03721ffc90.png"
+    ],
+    "2026-10|WPU-IAC606": [
+      "assets/product-photos/d826e346eb892831a8745aba.png",
+      "assets/product-photos/02031c2139b00b9365c640c4.png",
+      "assets/product-photos/9a0a1d25eab0bb0280a7b10d.png",
+      "assets/product-photos/8fda1cdeabb8c990614b074f.png",
+      "assets/product-photos/373d4ccc68c8ce084742f2b5.png",
+      "assets/product-photos/4d875f05ed41356268611016.png",
+      "assets/product-photos/a52c5c02e6a26a61ce372cb0.png",
+      "assets/product-photos/c36c30e96d0522105dc9abf0.png"
+    ],
+    "2026-10|WPU-JAC104": [
+      "assets/product-photos/14fcbfd639e01f9f20a63f7a.png",
+      "assets/product-photos/5975dc41e3f8939287f96d4a.png",
+      "assets/product-photos/95af4402cc89606be50bb024.png",
+      "assets/product-photos/11175714022a55739a2b549e.png",
+      "assets/product-photos/5e21bb4962b09ef6311eb2a3.png",
+      "assets/product-photos/848f4f9d25f4d23b5cf0aeb6.png",
+      "assets/product-photos/42c67916a1fa187aacac7b19.png",
+      "assets/product-photos/cb2ec7d20e67d21e5b2221d6.png"
+    ],
+    "2026-10|WPU-JAC104SPW": [
+      "assets/product-photos/411f54d66e4b47380c808585.png"
+    ],
+    "2026-10|WPU-JAC104SWW": [
+      "assets/product-photos/189480b7b9b7512fcbed3376.png",
+      "assets/product-photos/9861a5d0bb3f3f6c3ef25735.png",
+      "assets/product-photos/bf5cbf6e54f3a62af1249bca.png",
+      "assets/product-photos/ae6bb153506d3c587bca76c2.png",
+      "assets/product-photos/72cfdc0e1a0aff27f32c8c8b.png",
+      "assets/product-photos/008196bee2fd23a8d8e2e8f0.png",
+      "assets/product-photos/d3ba30895d0b672106c031fe.png",
+      "assets/product-photos/a3d2e74e8acc49959a61aff8.png"
+    ],
+    "2026-10|WPU-JAC115P": [
+      "assets/product-photos/41a9ce951942ea5b4de2bb4d.png",
+      "assets/product-photos/c59f76a0bc83a846a593bd1b.png",
+      "assets/product-photos/450854eca76d4a694ac339d9.png",
+      "assets/product-photos/b3aa81fdffbfaade27b6e3f3.png",
+      "assets/product-photos/868e8f3dbf40320079403b56.png",
+      "assets/product-photos/27d5d83e24a9405a0270d826.png",
+      "assets/product-photos/b6e0c8db0405ead0f6a34946.png",
+      "assets/product-photos/1f22076b44d492c9f59614fc.png"
+    ],
+    "2026-10|WPU-JAC115SN": [
+      "assets/product-photos/4e43983471526d322716fc9f.png",
+      "assets/product-photos/2bc4f08369e55d701c2f1fa3.png",
+      "assets/product-photos/bf8045538a5f734ea167a1a9.png",
+      "assets/product-photos/97da8c3914e1df5858bd3aa2.png",
+      "assets/product-photos/10fb70d133b709ee6bc87e42.png",
+      "assets/product-photos/fea993311d6eb28174544881.png",
+      "assets/product-photos/40f9707d038651e4d4cb5440.png",
+      "assets/product-photos/189fbb34afc259c92d43187a.png"
+    ],
+    "2026-10|WPU-JAC125": [
+      "assets/product-photos/af77c9cf53736fd9fabdcbb8.png",
+      "assets/product-photos/3ad4c6e65c9f6846b0126464.png",
+      "assets/product-photos/51113f2252f9cb18b6c151dd.png",
+      "assets/product-photos/596fe1e213a426c18377252b.png",
+      "assets/product-photos/04c257ab05a00e15426933ed.png",
+      "assets/product-photos/0ce9ad7d2c414988c4bccb61.png",
+      "assets/product-photos/92384e81cc0fdb23fb459570.png",
+      "assets/product-photos/f3ad8d0f9b8d3c4ae4617156.png",
+      "assets/product-photos/e2ce882a448c47e3e046fedc.png"
+    ],
+    "2026-10|WPU-JCC104": [
+      "assets/product-photos/499d31bf7648e2c123636532.png",
+      "assets/product-photos/524567a94a28debb57544611.png",
+      "assets/product-photos/f97270513094450886bfa6a0.png",
+      "assets/product-photos/aa3e2d8b17534c94673b9451.png",
+      "assets/product-photos/14a551efdf9267d8eeb75252.png",
+      "assets/product-photos/eda00af678511361e5de0bbd.png",
+      "assets/product-photos/a5c36dfef6782f7a97ae1f6e.png",
+      "assets/product-photos/669c89a3cd94d4621c0dcdd1.png"
+    ],
+    "2026-10|WPU-MAC306": [
+      "assets/product-photos/18f9435123787f3e82b9c344.png",
+      "assets/product-photos/6b89bdd5b9f0c4ba3eacb7ad.png",
+      "assets/product-photos/10960515235defe22fd6946c.png",
+      "assets/product-photos/24b5c4554de41e0f6b0d70b2.png",
+      "assets/product-photos/8551d27f008368aadd97a093.png",
+      "assets/product-photos/b4c5ef824a6f6bc537cec7fa.png",
+      "assets/product-photos/7b941cecb6fc083ecde3c303.png",
+      "assets/product-photos/95c0b7c49cb68cad861de74d.png"
+    ],
+    "2026-10|WPU-PBC204S": [
+      "assets/product-photos/cf5247f5fd3b0543df84f915.png",
+      "assets/product-photos/8f04a79b25216601e497a463.png",
+      "assets/product-photos/187de82143ea1459c9ce6fc7.png",
+      "assets/product-photos/c0fe0c54ab40b4217f3e6f23.png",
+      "assets/product-photos/183427000019a9d7929f7c0e.png",
+      "assets/product-photos/a349b7dd29d81105cd496dc6.png",
+      "assets/product-photos/1980dfc4e64ee0f69a9c0442.png",
+      "assets/product-photos/f66acd839f287ed134c820a6.png"
+    ],
+    "2026-10|WPU-TDF114": [
+      "assets/product-photos/596ab76169f56580c1bf7c39.png",
+      "assets/product-photos/a0387eb5cee93f6363ae70b4.png",
+      "assets/product-photos/207cac1ba955e6237b94faf6.png",
+      "assets/product-photos/63003c8ce06e3949b33abdab.png",
+      "assets/product-photos/b80f7200f71fae5f834f8024.png",
+      "assets/product-photos/07f27601df78798729ea3bee.png",
+      "assets/product-photos/8a4d4c4102606860a21334c4.png",
+      "assets/product-photos/2c743f6c2e1315d77acaeecb.png"
+    ],
+    "2026-11|ACL-130Z0SKPN": [
+      "assets/product-photos/1cfee270637c92e1c2d6d870.png",
+      "assets/product-photos/8f56c8e8ebf96e4c89c642a7.png",
+      "assets/product-photos/9430b30164741b44a05ecfb6.png",
+      "assets/product-photos/2561be9b65786594497dc5b1.png",
+      "assets/product-photos/35662ddcdd4642d94d6cce2f.png",
+      "assets/product-photos/105288e0a6580312b305fae8.png",
+      "assets/product-photos/fd750a4e5f085c68ad0a26bc.png",
+      "assets/product-photos/c264cf0ae37bf19740d846e1.png",
+      "assets/product-photos/904895bc8d51cbfa9fa61d67.png"
+    ],
+    "2026-11|ACL-15C1A": [
+      "assets/product-photos/b3e5a9aa7b8feab77e582f14.png",
+      "assets/product-photos/8cba1090fcb091fce3d18df8.png",
+      "assets/product-photos/d5b6d9dda42eb1e567fb949d.png",
+      "assets/product-photos/90604c019a7323b49e992b4a.png",
+      "assets/product-photos/7aa2f1c456965602fbea7051.png",
+      "assets/product-photos/3f0699e43a53563758d807d5.png",
+      "assets/product-photos/efeafdb827e91cf166fa0d7a.png",
+      "assets/product-photos/997152c66ed45771a91d6e50.png"
+    ],
+    "2026-11|ACL-16C2A": [
+      "assets/product-photos/905597927ad01cc00f05f31b.png",
+      "assets/product-photos/e2005f891149cc291b80a633.png",
+      "assets/product-photos/bed9e3c4f15c6c4987d688f4.png",
+      "assets/product-photos/5c510d0ef095206a169d9f6f.png",
+      "assets/product-photos/ad0ce4310fc25dc386e13f80.png",
+      "assets/product-photos/6a46d0f0370d182f73294aca.png",
+      "assets/product-photos/57fe32d2b3a315d849d99949.png"
+    ],
+    "2026-11|ACL-20C1A": [
+      "assets/product-photos/97b872c4f26a5dd318dfb82f.png",
+      "assets/product-photos/0b0a51dbb2b286e27263d469.png",
+      "assets/product-photos/7eec6da24ad55ffcc56940da.png",
+      "assets/product-photos/14e7c7017f7a2dfb7e984cc0.png",
+      "assets/product-photos/fb4db9276ea67b42cd70e87a.png"
+    ],
+    "2026-11|ACL-22C": [
+      "assets/product-photos/9075d92ae2bebf398779e1ea.png",
+      "assets/product-photos/d9c5804b9b3935e30ed4544a.png",
+      "assets/product-photos/126e2fc496ff8c121fc07c08.png",
+      "assets/product-photos/94bba33beca1248b3d9d8bfb.png",
+      "assets/product-photos/bd1ea4a33be715e55305ac12.png",
+      "assets/product-photos/79a2b9eb99bce04f75bf9a24.png",
+      "assets/product-photos/8f6e596e78416c6d4926177f.png"
+    ],
+    "2026-11|ACL-22C2A": [
+      "assets/product-photos/2647fd7096e36a1230234ce5.png",
+      "assets/product-photos/e6129502ee5359a19438d5c2.png",
+      "assets/product-photos/d7ba757615617513555896dc.png",
+      "assets/product-photos/8bc5f4c64b8c9d002ce0a964.png",
+      "assets/product-photos/0e84a473746213857de4ad80.png",
+      "assets/product-photos/4cf7dab597c89169b34e2e85.png",
+      "assets/product-photos/2bbfb219b939f07502014470.png"
+    ],
+    "2026-11|ACL-22P1C": [
+      "assets/product-photos/d4d5e2b20acf0cf99697ebd4.png",
+      "assets/product-photos/5ee0c7150ae82d14aab8309c.png",
+      "assets/product-photos/c2f20442b8f5097e954fd2b7.png",
+      "assets/product-photos/0023036f042908b31b2d567b.png",
+      "assets/product-photos/bc06a58c2fba686091ea4c98.png",
+      "assets/product-photos/061b1d90653486e68706ca99.png",
+      "assets/product-photos/8d0e330cca0e8603aadebf49.png"
+    ],
+    "2026-11|BID-F17D": [
+      "assets/product-photos/838de75bf1f1b7a014cce249.png"
+    ],
+    "2026-11|BID-F17DWW": [
+      "assets/product-photos/c18e859a6aa2b795f0b97ba5.png",
+      "assets/product-photos/07d883d1468cbc37488090a2.png",
+      "assets/product-photos/057cdf2828a195829c870b23.png",
+      "assets/product-photos/b6c96709bb804e6b78c87b06.png",
+      "assets/product-photos/596865487cb4f52cc11ad073.png",
+      "assets/product-photos/5634ccd31905184c1e53f895.png",
+      "assets/product-photos/2f21b9a0b0cdad9e23904f18.png",
+      "assets/product-photos/7bdd4fae8169c5e4805aff58.png"
+    ],
+    "2026-11|BID-S17D": [
+      "assets/product-photos/9144f6bc95199b9db8443f32.png",
+      "assets/product-photos/526c2e38bac1b5616e8af11c.png",
+      "assets/product-photos/d895346553cacba7421e3f08.png",
+      "assets/product-photos/257b47f641df91a2f1fea22e.png",
+      "assets/product-photos/77dd1774443f1ca7eb763013.png",
+      "assets/product-photos/c32b6febdf33b8d7d862f84c.png",
+      "assets/product-photos/439eefd9736748eab99f1095.png",
+      "assets/product-photos/73380f337f72b6b9c77730df.png",
+      "assets/product-photos/bbcbc8e391ad9dca2dba8777.png"
+    ],
+    "2026-11|MAT-SF520": [
+      "assets/product-photos/970d5835d5569579ee5f3e9c.png"
+    ],
+    "2026-11|MAT-SF530": [
+      "assets/product-photos/970d5835d5569579ee5f3e9c.png"
+    ],
+    "2026-11|MAT-SH520": [
+      "assets/product-photos/5a795bb8aba473f92a3f61f6.png",
+      "assets/product-photos/41ebac207532b17b0ab25835.png",
+      "assets/product-photos/2937666f2f93ae7fca406bc9.png",
+      "assets/product-photos/cc96db755dd44b08a5e0bdb5.png",
+      "assets/product-photos/42ba434aa468fbf36de8852c.png",
+      "assets/product-photos/65ba4e6218b7b1b9e4dc86f0.png",
+      "assets/product-photos/06f62d010233c1dfe92d976e.png"
+    ],
+    "2026-11|MAT-SH530": [
+      "assets/product-photos/5a795bb8aba473f92a3f61f6.png",
+      "assets/product-photos/41ebac207532b17b0ab25835.png",
+      "assets/product-photos/2937666f2f93ae7fca406bc9.png",
+      "assets/product-photos/cc96db755dd44b08a5e0bdb5.png",
+      "assets/product-photos/42ba434aa468fbf36de8852c.png",
+      "assets/product-photos/65ba4e6218b7b1b9e4dc86f0.png",
+      "assets/product-photos/06f62d010233c1dfe92d976e.png"
+    ],
+    "2026-11|MAT-SM230": [
+      "assets/product-photos/9e51d73589ada121acb1f86c.png",
+      "assets/product-photos/b5fed90e7f858a13c00ea6c4.png",
+      "assets/product-photos/dd244607cd4e066aed4bc30d.png",
+      "assets/product-photos/5aa17dbce0509001d68ded0c.png",
+      "assets/product-photos/3574590729940aabcac05e02.png",
+      "assets/product-photos/ac03714581a38533f2ba81e5.png",
+      "assets/product-photos/f289d3cb204375bc2e496cae.png",
+      "assets/product-photos/4344a04f43942952f8062e9a.png",
+      "assets/product-photos/9e825ea681bb891f689e4a66.png"
+    ],
+    "2026-11|MAT-SM430": [
+      "assets/product-photos/a04c72ce2a00fd99f1107c40.png"
+    ],
+    "2026-11|MAT-SM730": [
+      "assets/product-photos/bc7cc476227e042f976e4344.png"
+    ],
+    "2026-11|WPU-B610F": [
+      "assets/product-photos/a179b089825813e21c74cbf1.png",
+      "assets/product-photos/858e6bcbea3156f5cd6d620a.png",
+      "assets/product-photos/be29987078052066834ff9c3.png",
+      "assets/product-photos/ae00132c7935153577f41a23.png",
+      "assets/product-photos/b716db5b294f0ada8725c239.png",
+      "assets/product-photos/374e1dc213273c72e4429fe8.png",
+      "assets/product-photos/19e6cd8ee4847ae24a11aeaf.png",
+      "assets/product-photos/eb4dc7ebbcc31801f5083375.png"
+    ],
+    "2026-11|WPU-B700F (NANO)": [
+      "assets/product-photos/8890ad13b259d056410c80ca.png",
+      "assets/product-photos/4dabb7fc49a4517f142c7d96.png",
+      "assets/product-photos/56b6ed6ba88989cb8fa7b6bb.png",
+      "assets/product-photos/54eb17ecf6dbb0b5f1934696.png",
+      "assets/product-photos/838fe829e6c76234c090e16e.png",
+      "assets/product-photos/2481fc2249806fc2e66fd171.png",
+      "assets/product-photos/7ec55f79360a30bc147d0751.png",
+      "assets/product-photos/c168c0e9bda31dec886dde27.png"
+    ],
+    "2026-11|WPU-IAC425": [
+      "assets/product-photos/f262123e0f5dc0124d73c665.png",
+      "assets/product-photos/8ae745c7bc97596020ef2e47.png",
+      "assets/product-photos/15e87799e520b675ca0e86b4.png",
+      "assets/product-photos/d6683259f9b64d4e492ce271.png",
+      "assets/product-photos/6f311099459d19a970786690.png",
+      "assets/product-photos/7f360b7700ca215eafd4db2d.png",
+      "assets/product-photos/eb17f396ddf537fd0d8b2310.png",
+      "assets/product-photos/a3387fd10327dfe799f1612a.png"
+    ],
+    "2026-11|WPU-IAC506": [
+      "assets/product-photos/4d3d49019ef265c0145fc97c.png",
+      "assets/product-photos/84f7b177ee14d327abeaeb58.png",
+      "assets/product-photos/7faae53f691c6973739ddd19.png",
+      "assets/product-photos/b88b98681dfc00dfdc918b6d.png",
+      "assets/product-photos/d34f415c5c2dbb597e41b22f.png",
+      "assets/product-photos/78b78f36ab6120924f9bf710.png",
+      "assets/product-photos/0a182c0f3b371d8c3ac2fc1c.png",
+      "assets/product-photos/5500d9f12f6b3c03721ffc90.png"
+    ],
+    "2026-11|WPU-IAC606": [
+      "assets/product-photos/d826e346eb892831a8745aba.png",
+      "assets/product-photos/02031c2139b00b9365c640c4.png",
+      "assets/product-photos/9a0a1d25eab0bb0280a7b10d.png",
+      "assets/product-photos/8fda1cdeabb8c990614b074f.png",
+      "assets/product-photos/373d4ccc68c8ce084742f2b5.png",
+      "assets/product-photos/4d875f05ed41356268611016.png",
+      "assets/product-photos/a52c5c02e6a26a61ce372cb0.png",
+      "assets/product-photos/c36c30e96d0522105dc9abf0.png"
+    ],
+    "2026-11|WPU-JAC104": [
+      "assets/product-photos/14fcbfd639e01f9f20a63f7a.png",
+      "assets/product-photos/5975dc41e3f8939287f96d4a.png",
+      "assets/product-photos/95af4402cc89606be50bb024.png",
+      "assets/product-photos/11175714022a55739a2b549e.png",
+      "assets/product-photos/5e21bb4962b09ef6311eb2a3.png",
+      "assets/product-photos/848f4f9d25f4d23b5cf0aeb6.png",
+      "assets/product-photos/42c67916a1fa187aacac7b19.png",
+      "assets/product-photos/cb2ec7d20e67d21e5b2221d6.png"
+    ],
+    "2026-11|WPU-JAC104SPW": [
+      "assets/product-photos/411f54d66e4b47380c808585.png"
+    ],
+    "2026-11|WPU-JAC104SWW": [
+      "assets/product-photos/189480b7b9b7512fcbed3376.png",
+      "assets/product-photos/9861a5d0bb3f3f6c3ef25735.png",
+      "assets/product-photos/bf5cbf6e54f3a62af1249bca.png",
+      "assets/product-photos/ae6bb153506d3c587bca76c2.png",
+      "assets/product-photos/72cfdc0e1a0aff27f32c8c8b.png",
+      "assets/product-photos/008196bee2fd23a8d8e2e8f0.png",
+      "assets/product-photos/d3ba30895d0b672106c031fe.png",
+      "assets/product-photos/a3d2e74e8acc49959a61aff8.png"
+    ],
+    "2026-11|WPU-JAC115P": [
+      "assets/product-photos/41a9ce951942ea5b4de2bb4d.png",
+      "assets/product-photos/c59f76a0bc83a846a593bd1b.png",
+      "assets/product-photos/450854eca76d4a694ac339d9.png",
+      "assets/product-photos/b3aa81fdffbfaade27b6e3f3.png",
+      "assets/product-photos/868e8f3dbf40320079403b56.png",
+      "assets/product-photos/27d5d83e24a9405a0270d826.png",
+      "assets/product-photos/b6e0c8db0405ead0f6a34946.png",
+      "assets/product-photos/1f22076b44d492c9f59614fc.png"
+    ],
+    "2026-11|WPU-JAC115SN": [
+      "assets/product-photos/4e43983471526d322716fc9f.png",
+      "assets/product-photos/2bc4f08369e55d701c2f1fa3.png",
+      "assets/product-photos/bf8045538a5f734ea167a1a9.png",
+      "assets/product-photos/97da8c3914e1df5858bd3aa2.png",
+      "assets/product-photos/10fb70d133b709ee6bc87e42.png",
+      "assets/product-photos/fea993311d6eb28174544881.png",
+      "assets/product-photos/40f9707d038651e4d4cb5440.png",
+      "assets/product-photos/189fbb34afc259c92d43187a.png"
+    ],
+    "2026-11|WPU-JAC125": [
+      "assets/product-photos/af77c9cf53736fd9fabdcbb8.png",
+      "assets/product-photos/3ad4c6e65c9f6846b0126464.png",
+      "assets/product-photos/51113f2252f9cb18b6c151dd.png",
+      "assets/product-photos/596fe1e213a426c18377252b.png",
+      "assets/product-photos/04c257ab05a00e15426933ed.png",
+      "assets/product-photos/0ce9ad7d2c414988c4bccb61.png",
+      "assets/product-photos/92384e81cc0fdb23fb459570.png",
+      "assets/product-photos/f3ad8d0f9b8d3c4ae4617156.png",
+      "assets/product-photos/e2ce882a448c47e3e046fedc.png"
+    ],
+    "2026-11|WPU-JCC104": [
+      "assets/product-photos/499d31bf7648e2c123636532.png",
+      "assets/product-photos/524567a94a28debb57544611.png",
+      "assets/product-photos/f97270513094450886bfa6a0.png",
+      "assets/product-photos/aa3e2d8b17534c94673b9451.png",
+      "assets/product-photos/14a551efdf9267d8eeb75252.png",
+      "assets/product-photos/eda00af678511361e5de0bbd.png",
+      "assets/product-photos/a5c36dfef6782f7a97ae1f6e.png",
+      "assets/product-photos/669c89a3cd94d4621c0dcdd1.png"
+    ],
+    "2026-11|WPU-MAC306": [
+      "assets/product-photos/18f9435123787f3e82b9c344.png",
+      "assets/product-photos/6b89bdd5b9f0c4ba3eacb7ad.png",
+      "assets/product-photos/10960515235defe22fd6946c.png",
+      "assets/product-photos/24b5c4554de41e0f6b0d70b2.png",
+      "assets/product-photos/8551d27f008368aadd97a093.png",
+      "assets/product-photos/b4c5ef824a6f6bc537cec7fa.png",
+      "assets/product-photos/7b941cecb6fc083ecde3c303.png",
+      "assets/product-photos/95c0b7c49cb68cad861de74d.png"
+    ],
+    "2026-11|WPU-PBC204S": [
+      "assets/product-photos/cf5247f5fd3b0543df84f915.png",
+      "assets/product-photos/8f04a79b25216601e497a463.png",
+      "assets/product-photos/187de82143ea1459c9ce6fc7.png",
+      "assets/product-photos/c0fe0c54ab40b4217f3e6f23.png",
+      "assets/product-photos/183427000019a9d7929f7c0e.png",
+      "assets/product-photos/a349b7dd29d81105cd496dc6.png",
+      "assets/product-photos/1980dfc4e64ee0f69a9c0442.png",
+      "assets/product-photos/f66acd839f287ed134c820a6.png"
+    ],
+    "2026-11|WPU-TDC104": [
+      "assets/product-photos/1667b64aba6ed08874c9ae44.png"
+    ],
+    "2026-11|WPU-TDC114": [
+      "assets/product-photos/5bffee791281709786a71efd.png"
+    ],
+    "2026-11|WPU-TDF104": [
+      "assets/product-photos/f69e8fa17961cf4bb1eaf197.png"
+    ],
+    "2026-11|WPU-TDF114": [
+      "assets/product-photos/596ab76169f56580c1bf7c39.png"
+    ],
+    "2026-12|ACL-130Z0SKPN": [
+      "assets/product-photos/1cfee270637c92e1c2d6d870.png",
+      "assets/product-photos/8f56c8e8ebf96e4c89c642a7.png",
+      "assets/product-photos/9430b30164741b44a05ecfb6.png",
+      "assets/product-photos/2561be9b65786594497dc5b1.png",
+      "assets/product-photos/35662ddcdd4642d94d6cce2f.png",
+      "assets/product-photos/105288e0a6580312b305fae8.png",
+      "assets/product-photos/fd750a4e5f085c68ad0a26bc.png",
+      "assets/product-photos/c264cf0ae37bf19740d846e1.png",
+      "assets/product-photos/904895bc8d51cbfa9fa61d67.png"
+    ],
+    "2026-12|ACL-15C1A": [
+      "assets/product-photos/b3e5a9aa7b8feab77e582f14.png",
+      "assets/product-photos/8cba1090fcb091fce3d18df8.png",
+      "assets/product-photos/d5b6d9dda42eb1e567fb949d.png",
+      "assets/product-photos/90604c019a7323b49e992b4a.png",
+      "assets/product-photos/7aa2f1c456965602fbea7051.png",
+      "assets/product-photos/3f0699e43a53563758d807d5.png",
+      "assets/product-photos/efeafdb827e91cf166fa0d7a.png",
+      "assets/product-photos/997152c66ed45771a91d6e50.png"
+    ],
+    "2026-12|ACL-16C2A": [
+      "assets/product-photos/905597927ad01cc00f05f31b.png",
+      "assets/product-photos/e2005f891149cc291b80a633.png",
+      "assets/product-photos/bed9e3c4f15c6c4987d688f4.png",
+      "assets/product-photos/5c510d0ef095206a169d9f6f.png",
+      "assets/product-photos/ad0ce4310fc25dc386e13f80.png",
+      "assets/product-photos/6a46d0f0370d182f73294aca.png",
+      "assets/product-photos/57fe32d2b3a315d849d99949.png"
+    ],
+    "2026-12|ACL-20C1A": [
+      "assets/product-photos/97b872c4f26a5dd318dfb82f.png",
+      "assets/product-photos/0b0a51dbb2b286e27263d469.png",
+      "assets/product-photos/7eec6da24ad55ffcc56940da.png",
+      "assets/product-photos/14e7c7017f7a2dfb7e984cc0.png",
+      "assets/product-photos/fb4db9276ea67b42cd70e87a.png"
+    ],
+    "2026-12|ACL-22C": [
+      "assets/product-photos/9075d92ae2bebf398779e1ea.png",
+      "assets/product-photos/d9c5804b9b3935e30ed4544a.png",
+      "assets/product-photos/126e2fc496ff8c121fc07c08.png",
+      "assets/product-photos/94bba33beca1248b3d9d8bfb.png",
+      "assets/product-photos/bd1ea4a33be715e55305ac12.png",
+      "assets/product-photos/79a2b9eb99bce04f75bf9a24.png",
+      "assets/product-photos/8f6e596e78416c6d4926177f.png"
+    ],
+    "2026-12|ACL-22C2A": [
+      "assets/product-photos/2647fd7096e36a1230234ce5.png",
+      "assets/product-photos/e6129502ee5359a19438d5c2.png",
+      "assets/product-photos/d7ba757615617513555896dc.png",
+      "assets/product-photos/8bc5f4c64b8c9d002ce0a964.png",
+      "assets/product-photos/0e84a473746213857de4ad80.png",
+      "assets/product-photos/4cf7dab597c89169b34e2e85.png",
+      "assets/product-photos/2bbfb219b939f07502014470.png"
+    ],
+    "2026-12|ACL-22P1C": [
+      "assets/product-photos/d4d5e2b20acf0cf99697ebd4.png",
+      "assets/product-photos/5ee0c7150ae82d14aab8309c.png",
+      "assets/product-photos/c2f20442b8f5097e954fd2b7.png",
+      "assets/product-photos/0023036f042908b31b2d567b.png",
+      "assets/product-photos/bc06a58c2fba686091ea4c98.png",
+      "assets/product-photos/061b1d90653486e68706ca99.png",
+      "assets/product-photos/8d0e330cca0e8603aadebf49.png"
+    ],
+    "2026-12|BID-F17D": [
+      "assets/product-photos/838de75bf1f1b7a014cce249.png"
+    ],
+    "2026-12|BID-F17DWW": [
+      "assets/product-photos/c18e859a6aa2b795f0b97ba5.png",
+      "assets/product-photos/07d883d1468cbc37488090a2.png",
+      "assets/product-photos/057cdf2828a195829c870b23.png",
+      "assets/product-photos/b6c96709bb804e6b78c87b06.png",
+      "assets/product-photos/596865487cb4f52cc11ad073.png",
+      "assets/product-photos/5634ccd31905184c1e53f895.png",
+      "assets/product-photos/2f21b9a0b0cdad9e23904f18.png",
+      "assets/product-photos/7bdd4fae8169c5e4805aff58.png"
+    ],
+    "2026-12|BID-S17D": [
+      "assets/product-photos/9144f6bc95199b9db8443f32.png",
+      "assets/product-photos/526c2e38bac1b5616e8af11c.png",
+      "assets/product-photos/d895346553cacba7421e3f08.png",
+      "assets/product-photos/257b47f641df91a2f1fea22e.png",
+      "assets/product-photos/77dd1774443f1ca7eb763013.png",
+      "assets/product-photos/c32b6febdf33b8d7d862f84c.png",
+      "assets/product-photos/439eefd9736748eab99f1095.png",
+      "assets/product-photos/73380f337f72b6b9c77730df.png",
+      "assets/product-photos/bbcbc8e391ad9dca2dba8777.png"
+    ],
+    "2026-12|MAT-SF520": [
+      "assets/product-photos/970d5835d5569579ee5f3e9c.png"
+    ],
+    "2026-12|MAT-SF530": [
+      "assets/product-photos/970d5835d5569579ee5f3e9c.png"
+    ],
+    "2026-12|MAT-SH520": [
+      "assets/product-photos/5a795bb8aba473f92a3f61f6.png",
+      "assets/product-photos/41ebac207532b17b0ab25835.png",
+      "assets/product-photos/2937666f2f93ae7fca406bc9.png",
+      "assets/product-photos/cc96db755dd44b08a5e0bdb5.png",
+      "assets/product-photos/42ba434aa468fbf36de8852c.png",
+      "assets/product-photos/65ba4e6218b7b1b9e4dc86f0.png",
+      "assets/product-photos/06f62d010233c1dfe92d976e.png"
+    ],
+    "2026-12|MAT-SH530": [
+      "assets/product-photos/5a795bb8aba473f92a3f61f6.png",
+      "assets/product-photos/41ebac207532b17b0ab25835.png",
+      "assets/product-photos/2937666f2f93ae7fca406bc9.png",
+      "assets/product-photos/cc96db755dd44b08a5e0bdb5.png",
+      "assets/product-photos/42ba434aa468fbf36de8852c.png",
+      "assets/product-photos/65ba4e6218b7b1b9e4dc86f0.png",
+      "assets/product-photos/06f62d010233c1dfe92d976e.png"
+    ],
+    "2026-12|MAT-SM230": [
+      "assets/product-photos/9e51d73589ada121acb1f86c.png",
+      "assets/product-photos/b5fed90e7f858a13c00ea6c4.png",
+      "assets/product-photos/dd244607cd4e066aed4bc30d.png",
+      "assets/product-photos/5aa17dbce0509001d68ded0c.png",
+      "assets/product-photos/3574590729940aabcac05e02.png",
+      "assets/product-photos/ac03714581a38533f2ba81e5.png",
+      "assets/product-photos/f289d3cb204375bc2e496cae.png",
+      "assets/product-photos/4344a04f43942952f8062e9a.png",
+      "assets/product-photos/9e825ea681bb891f689e4a66.png"
+    ],
+    "2026-12|MAT-SM430": [
+      "assets/product-photos/a04c72ce2a00fd99f1107c40.png"
+    ],
+    "2026-12|MAT-SM730": [
+      "assets/product-photos/bc7cc476227e042f976e4344.png"
+    ],
+    "2026-12|WPU-B610F": [
+      "assets/product-photos/a179b089825813e21c74cbf1.png",
+      "assets/product-photos/858e6bcbea3156f5cd6d620a.png",
+      "assets/product-photos/be29987078052066834ff9c3.png",
+      "assets/product-photos/ae00132c7935153577f41a23.png",
+      "assets/product-photos/b716db5b294f0ada8725c239.png",
+      "assets/product-photos/374e1dc213273c72e4429fe8.png",
+      "assets/product-photos/19e6cd8ee4847ae24a11aeaf.png",
+      "assets/product-photos/eb4dc7ebbcc31801f5083375.png"
+    ],
+    "2026-12|WPU-B700F (NANO)": [
+      "assets/product-photos/8890ad13b259d056410c80ca.png",
+      "assets/product-photos/4dabb7fc49a4517f142c7d96.png",
+      "assets/product-photos/56b6ed6ba88989cb8fa7b6bb.png",
+      "assets/product-photos/54eb17ecf6dbb0b5f1934696.png",
+      "assets/product-photos/838fe829e6c76234c090e16e.png",
+      "assets/product-photos/2481fc2249806fc2e66fd171.png",
+      "assets/product-photos/7ec55f79360a30bc147d0751.png",
+      "assets/product-photos/c168c0e9bda31dec886dde27.png"
+    ],
+    "2026-12|WPU-IAC425": [
+      "assets/product-photos/f262123e0f5dc0124d73c665.png",
+      "assets/product-photos/8ae745c7bc97596020ef2e47.png",
+      "assets/product-photos/15e87799e520b675ca0e86b4.png",
+      "assets/product-photos/d6683259f9b64d4e492ce271.png",
+      "assets/product-photos/6f311099459d19a970786690.png",
+      "assets/product-photos/7f360b7700ca215eafd4db2d.png",
+      "assets/product-photos/eb17f396ddf537fd0d8b2310.png",
+      "assets/product-photos/a3387fd10327dfe799f1612a.png"
+    ],
+    "2026-12|WPU-IAC506": [
+      "assets/product-photos/4d3d49019ef265c0145fc97c.png",
+      "assets/product-photos/84f7b177ee14d327abeaeb58.png",
+      "assets/product-photos/7faae53f691c6973739ddd19.png",
+      "assets/product-photos/b88b98681dfc00dfdc918b6d.png",
+      "assets/product-photos/d34f415c5c2dbb597e41b22f.png",
+      "assets/product-photos/78b78f36ab6120924f9bf710.png",
+      "assets/product-photos/0a182c0f3b371d8c3ac2fc1c.png",
+      "assets/product-photos/5500d9f12f6b3c03721ffc90.png"
+    ],
+    "2026-12|WPU-IAC606": [
+      "assets/product-photos/d826e346eb892831a8745aba.png",
+      "assets/product-photos/02031c2139b00b9365c640c4.png",
+      "assets/product-photos/9a0a1d25eab0bb0280a7b10d.png",
+      "assets/product-photos/8fda1cdeabb8c990614b074f.png",
+      "assets/product-photos/373d4ccc68c8ce084742f2b5.png",
+      "assets/product-photos/4d875f05ed41356268611016.png",
+      "assets/product-photos/a52c5c02e6a26a61ce372cb0.png",
+      "assets/product-photos/c36c30e96d0522105dc9abf0.png"
+    ],
+    "2026-12|WPU-JAC104": [
+      "assets/product-photos/14fcbfd639e01f9f20a63f7a.png",
+      "assets/product-photos/5975dc41e3f8939287f96d4a.png",
+      "assets/product-photos/95af4402cc89606be50bb024.png",
+      "assets/product-photos/11175714022a55739a2b549e.png",
+      "assets/product-photos/5e21bb4962b09ef6311eb2a3.png",
+      "assets/product-photos/848f4f9d25f4d23b5cf0aeb6.png",
+      "assets/product-photos/42c67916a1fa187aacac7b19.png",
+      "assets/product-photos/cb2ec7d20e67d21e5b2221d6.png"
+    ],
+    "2026-12|WPU-JAC104SPW": [
+      "assets/product-photos/411f54d66e4b47380c808585.png"
+    ],
+    "2026-12|WPU-JAC104SWW": [
+      "assets/product-photos/189480b7b9b7512fcbed3376.png",
+      "assets/product-photos/9861a5d0bb3f3f6c3ef25735.png",
+      "assets/product-photos/bf5cbf6e54f3a62af1249bca.png",
+      "assets/product-photos/ae6bb153506d3c587bca76c2.png",
+      "assets/product-photos/72cfdc0e1a0aff27f32c8c8b.png",
+      "assets/product-photos/008196bee2fd23a8d8e2e8f0.png",
+      "assets/product-photos/d3ba30895d0b672106c031fe.png",
+      "assets/product-photos/a3d2e74e8acc49959a61aff8.png"
+    ],
+    "2026-12|WPU-JAC115P": [
+      "assets/product-photos/41a9ce951942ea5b4de2bb4d.png",
+      "assets/product-photos/c59f76a0bc83a846a593bd1b.png",
+      "assets/product-photos/450854eca76d4a694ac339d9.png",
+      "assets/product-photos/b3aa81fdffbfaade27b6e3f3.png",
+      "assets/product-photos/868e8f3dbf40320079403b56.png",
+      "assets/product-photos/27d5d83e24a9405a0270d826.png",
+      "assets/product-photos/b6e0c8db0405ead0f6a34946.png",
+      "assets/product-photos/1f22076b44d492c9f59614fc.png"
+    ],
+    "2026-12|WPU-JAC115SN": [
+      "assets/product-photos/4e43983471526d322716fc9f.png",
+      "assets/product-photos/2bc4f08369e55d701c2f1fa3.png",
+      "assets/product-photos/bf8045538a5f734ea167a1a9.png",
+      "assets/product-photos/97da8c3914e1df5858bd3aa2.png",
+      "assets/product-photos/10fb70d133b709ee6bc87e42.png",
+      "assets/product-photos/fea993311d6eb28174544881.png",
+      "assets/product-photos/40f9707d038651e4d4cb5440.png",
+      "assets/product-photos/189fbb34afc259c92d43187a.png"
+    ],
+    "2026-12|WPU-JAC125": [
+      "assets/product-photos/af77c9cf53736fd9fabdcbb8.png",
+      "assets/product-photos/3ad4c6e65c9f6846b0126464.png",
+      "assets/product-photos/51113f2252f9cb18b6c151dd.png",
+      "assets/product-photos/596fe1e213a426c18377252b.png",
+      "assets/product-photos/04c257ab05a00e15426933ed.png",
+      "assets/product-photos/0ce9ad7d2c414988c4bccb61.png",
+      "assets/product-photos/92384e81cc0fdb23fb459570.png",
+      "assets/product-photos/f3ad8d0f9b8d3c4ae4617156.png",
+      "assets/product-photos/e2ce882a448c47e3e046fedc.png"
+    ],
+    "2026-12|WPU-JCC104": [
+      "assets/product-photos/499d31bf7648e2c123636532.png",
+      "assets/product-photos/524567a94a28debb57544611.png",
+      "assets/product-photos/f97270513094450886bfa6a0.png",
+      "assets/product-photos/aa3e2d8b17534c94673b9451.png",
+      "assets/product-photos/14a551efdf9267d8eeb75252.png",
+      "assets/product-photos/eda00af678511361e5de0bbd.png",
+      "assets/product-photos/a5c36dfef6782f7a97ae1f6e.png",
+      "assets/product-photos/669c89a3cd94d4621c0dcdd1.png"
+    ],
+    "2026-12|WPU-MAC306": [
+      "assets/product-photos/18f9435123787f3e82b9c344.png",
+      "assets/product-photos/6b89bdd5b9f0c4ba3eacb7ad.png",
+      "assets/product-photos/10960515235defe22fd6946c.png",
+      "assets/product-photos/24b5c4554de41e0f6b0d70b2.png",
+      "assets/product-photos/8551d27f008368aadd97a093.png",
+      "assets/product-photos/b4c5ef824a6f6bc537cec7fa.png",
+      "assets/product-photos/7b941cecb6fc083ecde3c303.png",
+      "assets/product-photos/95c0b7c49cb68cad861de74d.png"
+    ],
+    "2026-12|WPU-PBC204S": [
+      "assets/product-photos/cf5247f5fd3b0543df84f915.png",
+      "assets/product-photos/8f04a79b25216601e497a463.png",
+      "assets/product-photos/187de82143ea1459c9ce6fc7.png",
+      "assets/product-photos/c0fe0c54ab40b4217f3e6f23.png",
+      "assets/product-photos/183427000019a9d7929f7c0e.png",
+      "assets/product-photos/a349b7dd29d81105cd496dc6.png",
+      "assets/product-photos/1980dfc4e64ee0f69a9c0442.png",
+      "assets/product-photos/f66acd839f287ed134c820a6.png"
+    ],
+    "2026-12|WPU-TDC104": [
+      "assets/product-photos/1667b64aba6ed08874c9ae44.png"
+    ],
+    "2026-12|WPU-TDC114": [
+      "assets/product-photos/5bffee791281709786a71efd.png"
+    ],
+    "2026-12|WPU-TDF104": [
+      "assets/product-photos/f69e8fa17961cf4bb1eaf197.png"
+    ],
+    "2026-12|WPU-TDF114": [
+      "assets/product-photos/596ab76169f56580c1bf7c39.png"
+    ]
+  }
 }
