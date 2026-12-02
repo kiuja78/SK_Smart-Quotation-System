@@ -34,10 +34,6 @@ async function runTest(browser,blockedImage){
   await page.goto(origin+'/index.html',{waitUntil:'domcontentloaded'});
   await page.waitForSelector('#paper .paper-page',{timeout:15000});
   await page.locator('#openImageBtn').click();
-  await page.waitForFunction(()=>{
-    const image=document.querySelector('#modalImageWrap img');
-    return image&&image.complete&&image.naturalWidth>500;
-  },undefined,{timeout:45000});
   if(blockedImage){
     await page.waitForFunction(()=>/제품.*사진.*준비|제품.*사진.*불러|제품 원본 사진/.test(document.querySelector('#modalImageWrap')?.textContent||''),undefined,{timeout:45000});
     assert.equal(await page.locator('#modalImageWrap img').count(),0,'Do not export with missing original photo');
@@ -51,6 +47,10 @@ async function runTest(browser,blockedImage){
     await context.close();
     return {blockedImage,rejectedMissingPhoto:true};
   }
+  await page.waitForFunction(()=>{
+    const image=document.querySelector('#modalImageWrap img');
+    return image&&image.complete&&image.naturalWidth>500;
+  },undefined,{timeout:45000});
   await page.waitForFunction(()=>window.SKMagicQuoteShare?.files()?.length>0,undefined,{timeout:45000});
   // The PDF and shared PNG are built from the same canvas. Confirm a real
   // original image contributes visible (red SK logo) pixels below the header.
