@@ -1,0 +1,37 @@
+name: Verify SK Magic quote PDF and image export
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-quote-export.yml'
+      - 'scripts/smoke-export.cjs'
+      - 'assets/app.v2.3.0.js'
+      - 'index.html'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-export-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax check
+        run: |
+          node --check assets/app.v2.3.0.js
+          node --check assets/mobile-pwa.v2.1.0.js
+          node --check service-worker.js
+          node --check assets/vendor/html2canvas-1.4.1.min.js
+          node --check assets/vendor/jspdf-2.5.1.umd.min.js
+          node --check scripts/smoke-export.cjs
+      - name: Install Playwright browser
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Test PNG preview and PDF download with healthy and CORS-blocked product photos
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/skmagic-http.log 2>&1 &
+          node scripts/smoke-export.cjs

@@ -1,6 +1,11 @@
 name: Update SK Magic original product photos
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-product-photos.yml'
+      - 'scripts/sync_product_images.py'
 permissions:
   contents: write
 jobs:
