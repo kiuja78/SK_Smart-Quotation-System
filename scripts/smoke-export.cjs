@@ -38,6 +38,7 @@ async function runTest(browser,blockedImage){
     const image=document.querySelector('#modalImageWrap img');
     return image&&image.complete&&image.naturalWidth>500;
   },undefined,{timeout:45000});
+  await page.waitForFunction(()=>window.SKMagicQuoteShare?.files()?.length>0,undefined,{timeout:45000});
   const status=await page.locator('#imageCopyStatus').innerText();
   if(blockedImage)assert.match(status,/제품사진|사진/);
   await page.locator('#closeModal').click();
