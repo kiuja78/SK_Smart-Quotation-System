@@ -54,46 +54,41 @@ async function runTest(browser,blockedImage){
   await page.waitForFunction(()=>window.SKMagicQuoteShare?.files()?.length>0,undefined,{timeout:45000});
   // The PDF and shared PNG are built from the same canvas. Confirm a real
   // original image contributes visible (red SK logo) pixels below the header.
-  const photoCheck=await page.evaluate(async()=>{
-    const file=window.SKMagicQuoteShare.files()[0];
-    const image=await createImageBitmap(file);
-    const source=document.querySelector('#paper .paper-page');
-    const holder=source?.querySelector('.detail-photo');
-    if(!source||!holder)return {hasPhoto:false,error:'Missing quote photo holder'};
-    const base=source.getBoundingClientRect(),region=holder.getBoundingClientRect();
-    const xRatio=image.width/base.width,yRatio=image.height/base.height;
-    const x0=Math.max(0,Math.floor((region.left-base.left)*xRatio));
-    const x1=Math.min(image.width,Math.ceil((region.right-base.left)*xRatio));
-    const y0=Math.max(0,Math.floor((region.top-base.top)*yRatio));
-    const y1=Math.min(image.height,Math.ceil((region.bottom-base.top)*yRatio));
-    const canvas=document.createElement('canvas');
-    canvas.width=image.width;canvas.height=image.height;
-    const ctx=canvas.getContext('2d',{willReadFrequently:true});
-    ctx.drawImage(image,0,0);
-    const {data,width}=ctx.getImageData(0,0,canvas.width,canvas.height);
-    let red=0,nonwhite=0;
-    for(let y=y0;y<y1;y++){
-      for(let x=x0;x<x1;x++){
-        const i=(y*width+x)*4;
-        const r=data[i],g=data[i+1],b=data[i+2];
-        if(r>130&&r>g*1.35&&r>b*1.35)red++;
-        if(Math.min(r,g,b)<190)nonwhite++;
+  const photoChecks=await page.evaluate(async()=>{
+    const files=window.SKMagicQuoteShare.files();
+    const pages=[...document.querySelectorAll('#paper .paper-page')];
+    const out=[];
+    for(let pageIndex=0;pageIndex<files.length;pageIndex++){
+      const source=pages[pageIndex],holder=source?.querySelector('.detail-photo');
+      const row={page:pageIndex+1,hasHolder:!!holder};
+      if(!source||!holder){out.push(row);continue;}
+      const img=await createImageBitmap(files[pageIndex]);
+      const base=source.getBoundingClientRect(),region=holder.getBoundingClientRect();
+      const xRatio=img.width/base.width,yRatio=img.height/base.height;
+      const x0=Math.max(0,Math.floor((region.left-base.left)*xRatio));
+      const x1=Math.min(img.width,Math.ceil((region.right-base.left)*xRatio));
+      const y0=Math.max(0,Math.floor((region.top-base.top)*yRatio));
+      const y1=Math.min(img.height,Math.ceil((region.bottom-base.top)*yRatio));
+      const canvas=document.createElement('canvas');canvas.width=img.width;canvas.height=img.height;
+      const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(img,0,0);
+      const {data,width}=ctx.getImageData(0,0,canvas.width,canvas.height);
+      let red=0;
+      for(let y=y0;y<y1;y+=2){
+        for(let x=x0;x<x1;x+=2){
+          const i=(y*width+x)*4,r=data[i],g=data[i+1],b=data[i+2];
+          if(r>130&&r>g*1.35&&r>b*1.35)red++;
+        }
       }
+      out.push({...row,red,rect:[x0,y0,x1,y1],image:[img.width,img.height]});
     }
-    const bins=Array.from({length:12},()=>0),nonWhiteBins=Array.from({length:12},()=>0);
-    for(let y=0;y<image.height;y+=2){
-      for(let x=Math.floor(image.width*.02);x<Math.floor(image.width*.43);x+=2){
-        const i=(y*width+x)*4;
-        const r=data[i],g=data[i+1],b=data[i+2];
-        if(r>130&&r>g*1.35&&r>b*1.35)bins[Math.min(11,Math.floor(y/image.height*12))]++;
-        if(Math.min(r,g,b)<190)nonWhiteBins[Math.min(11,Math.floor(y/image.height*12))]++;
-      }
-    }
-    return {hasPhoto:red>15,red,nonwhite,rect:[x0,y0,x1,y1],page:[image.width,image.height],bins,nonWhiteBins};
+    return out;
   });
-  console.log('PHOTO_CHECK',JSON.stringify(photoCheck));
+  console.log('PHOTO_CHECKS',JSON.stringify(photoChecks));
   console.log('PHOTO_DEBUG',JSON.stringify(await page.evaluate(()=>window.__skQuotePhotoDebug||null)));
-  assert.ok(photoCheck.hasPhoto,'Saved PNG must include product-image pixels in the correct card: '+JSON.stringify(photoCheck));
+  assert.ok(photoChecks.some(x=>x.hasHolder),'No product photo holder in quote export.');
+  for(const check of photoChecks.filter(x=>x.hasHolder)){
+    assert.ok(check.red>12,'Product photo pixels missing on '+check.page+': '+JSON.stringify(photoChecks));
+  }
   await page.locator('#closeModal').click();
   const downloadPromise=page.waitForEvent('download',{timeout:50000});
   await page.locator('#savePdfBtn').click();
