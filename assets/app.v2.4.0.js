@@ -1435,6 +1435,7 @@
     const p=page.getBoundingClientRect();
     if(!p.width||!p.height)throw new Error('견적서 출력 크기를 확인할 수 없습니다.');
     const scaleX=canvas.width/p.width,scaleY=canvas.height/p.height;
+    window.__skQuotePhotoDebug={page:[p.x,p.y,p.width,p.height],canvas:[canvas.width,canvas.height],holders:[]};
     for(const holder of page.querySelectorAll('.detail-photo')){
       const img=holder.querySelector('img'),model=holder.closest('.detail-card')?.dataset.detailModel||'제품';
       if(!img||!img.naturalWidth||!img.naturalHeight||!/^data:image\//i.test(img.currentSrc||img.src||'')){
@@ -1442,6 +1443,7 @@
       }
       const box=img.getBoundingClientRect(),crop=holder.getBoundingClientRect();
       const factor=Math.min(box.width/img.naturalWidth,box.height/img.naturalHeight);
+      window.__skQuotePhotoDebug.holders.push({model,img:[img.naturalWidth,img.naturalHeight],box:[box.x,box.y,box.width,box.height],crop:[crop.x,crop.y,crop.width,crop.height]});
       const iw=img.naturalWidth*factor,ih=img.naturalHeight*factor;
       context.save();
       context.beginPath();

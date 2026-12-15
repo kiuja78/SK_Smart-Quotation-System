@@ -92,6 +92,7 @@ async function runTest(browser,blockedImage){
     return {hasPhoto:red>15,red,nonwhite,rect:[x0,y0,x1,y1],page:[image.width,image.height],bins,nonWhiteBins};
   });
   console.log('PHOTO_CHECK',JSON.stringify(photoCheck));
+  console.log('PHOTO_DEBUG',JSON.stringify(await page.evaluate(()=>window.__skQuotePhotoDebug||null)));
   assert.ok(photoCheck.hasPhoto,'Saved PNG must include product-image pixels in the correct card: '+JSON.stringify(photoCheck));
   await page.locator('#closeModal').click();
   const downloadPromise=page.waitForEvent('download',{timeout:50000});
