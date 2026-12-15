@@ -504,7 +504,7 @@
     }
     // Market claims are appended only where the model is an explicit match.
     // They remain optional: users can deselect, edit or remove each entry.
-    for(const f of VERIFIED_MODEL_HIGHLIGHTS[String(q.model||'').trim().toUpperCase()]||[]){
+    if(candidates.length<3)for(const f of VERIFIED_MODEL_HIGHLIGHTS[String(q.model||'').trim().toUpperCase()]||[]){
       const key=normalizeFeatureKey(f);
       if(!seen.has(key)){seen.add(key);candidates.push(f)}
     }
