@@ -80,7 +80,16 @@ async function runTest(browser,blockedImage){
         if(Math.min(r,g,b)<190)nonwhite++;
       }
     }
-    return {hasPhoto:red>15,red,nonwhite,rect:[x0,y0,x1,y1],page:[image.width,image.height]};
+    const bins=Array.from({length:12},()=>0),nonWhiteBins=Array.from({length:12},()=>0);
+    for(let y=0;y<image.height;y+=2){
+      for(let x=Math.floor(image.width*.02);x<Math.floor(image.width*.43);x+=2){
+        const i=(y*width+x)*4;
+        const r=data[i],g=data[i+1],b=data[i+2];
+        if(r>130&&r>g*1.35&&r>b*1.35)bins[Math.min(11,Math.floor(y/image.height*12))]++;
+        if(Math.min(r,g,b)<190)nonWhiteBins[Math.min(11,Math.floor(y/image.height*12))]++;
+      }
+    }
+    return {hasPhoto:red>15,red,nonwhite,rect:[x0,y0,x1,y1],page:[image.width,image.height],bins,nonWhiteBins};
   });
   console.log('PHOTO_CHECK',JSON.stringify(photoCheck));
   assert.ok(photoCheck.hasPhoto,'Saved PNG must include product-image pixels in the correct card: '+JSON.stringify(photoCheck));
