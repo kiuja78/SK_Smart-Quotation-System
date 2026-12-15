@@ -1,0 +1,49 @@
+
+/* SK매직 V2.4: quote facts/feature flow — fixed A4 canvas */
+.sq-basics-editor{margin:11px 0;border:1px solid #d7e6f2;background:#f4f9ff;border-radius:12px;padding:11px 13px}
+.sq-basics-editor>summary{cursor:pointer;font-size:13px;font-weight:850;color:#1c4e7b}
+.sq-basics-editor p{font-size:11px;color:#627b91;line-height:1.5;margin:10px 0}
+.sq-basics-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 12px}
+.sq-basics-fields label{display:block;font-size:12px;font-weight:850;color:#345a79}
+.sq-basics-fields input{display:block;width:100%;box-sizing:border-box;margin-top:5px;padding:10px;border:1px solid #cbdbe8;border-radius:8px;font-size:12px;background:white;color:#172e43}
+.sq-feature-picker-footer{flex-wrap:wrap!important}
+@media(max-width:560px){.sq-basics-fields{grid-template-columns:1fr}}
+:is(#paper,.export-paper) .sq-card-efficient .sq-card-header{padding:9px 15px 8px!important}
+:is(#paper,.export-paper) .sq-card-efficient .sq-card-hero,
+:is(#paper,.export-paper) .first-page .sq-card-efficient .sq-card-hero,
+:is(#paper,.export-paper) .details-page .sq-card-efficient .sq-card-hero,
+:is(#paper,.export-paper) .sq-shared-page .sq-card-efficient .sq-card-hero{
+  display:grid!important;grid-template-columns:165px minmax(0,1fr)!important;gap:14px!important;
+  padding:8px 15px!important;align-items:start!important;
+}
+:is(#paper,.export-paper) .sq-card-efficient .sq-photo,
+:is(#paper,.export-paper) .first-page .sq-card-efficient .sq-photo,
+:is(#paper,.export-paper) .details-page .sq-card-efficient .sq-photo,
+:is(#paper,.export-paper) .sq-summary-single .sq-card-efficient .sq-photo,
+:is(#paper,.export-paper) .sq-summary-many .sq-card-efficient .sq-photo,
+:is(#paper,.export-paper) .sq-shared-page .sq-card-efficient .sq-photo{
+  position:relative!important;width:165px!important;min-width:165px!important;max-width:165px!important;
+  height:190px!important;min-height:190px!important;max-height:190px!important;
+  margin:0!important;padding:7px!important;overflow:hidden!important;box-sizing:border-box!important;
+}
+:is(#paper,.export-paper) .sq-card-efficient .sq-photo img{
+  position:static!important;display:block!important;width:100%!important;height:100%!important;
+  object-fit:contain!important;object-position:center center!important;transform:none!important;
+}
+:is(#paper,.export-paper) .sq-card-efficient .sq-spec-panel{box-sizing:border-box!important;width:100%!important;min-width:0!important}
+:is(#paper,.export-paper) .sq-card-efficient .sq-fact{grid-template-columns:89px minmax(0,1fr)!important;gap:8px!important;padding:5.5px 0!important}
+:is(#paper,.export-paper) .sq-card-efficient .sq-fact-key{font-size:11px!important;white-space:nowrap!important}
+:is(#paper,.export-paper) .sq-card-efficient .sq-fact-val{font-size:12.2px!important;line-height:1.4!important}
+:is(#paper,.export-paper) .sq-card-efficient .sq-fact-empty{color:#849aaf!important;font-weight:500!important}
+:is(#paper,.export-paper) .sq-card-efficient .sq-spec-title{padding:0 0 4px!important;margin:0 0 2px!important}
+:is(#paper,.export-paper) .sq-card-efficient .sq-feature-panel-wide,
+:is(#paper,.export-paper) .first-page .sq-card-efficient .sq-feature-panel-wide,
+:is(#paper,.export-paper) .details-page .sq-card-efficient .sq-feature-panel-wide{
+  margin:1px 15px 10px!important;padding:7px 0 0!important;border-top:1px solid #e0eaf3!important;
+}
+:is(#paper,.export-paper) .sq-card-efficient .sq-feature-panel-wide .sq-feature-heading{margin-bottom:6px!important}
+:is(#paper,.export-paper) .sq-card-efficient .sq-feature-grid{gap:5px 8px!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+:is(#paper,.export-paper) .sq-card-efficient .sq-feature{padding:6px 8px!important;min-height:0!important;line-height:1.38!important;font-size:12px!important}
+:is(#paper,.export-paper) .sq-page-tight .sq-card-efficient .sq-photo{height:180px!important;min-height:180px!important;max-height:180px!important}
+:is(#paper,.export-paper) .sq-feature-flow{margin-top:11px!important}
+:is(#paper,.export-paper) .sq-flow-page .continuation-header{margin-bottom:11px!important}

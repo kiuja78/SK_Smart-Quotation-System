@@ -1,11 +1,13 @@
-name: Verify SK Magic quote PDF and image export
+name: Verify SK Magic quote PDF, PNG and layout
 on:
   push:
     branches: [main]
     paths:
       - '.github/workflows/verify-quote-export.yml'
       - 'scripts/smoke-export.cjs'
-      - 'assets/app.v2.3.1.js'
+      - 'assets/app.v2.4.0.js'
+      - 'assets/print-layout.v2.4.0.css'
+      - 'scripts/layout-regression-v240.cjs'
       - 'index.html'
   workflow_dispatch:
 permissions:
@@ -21,7 +23,8 @@ jobs:
           node-version: '22'
       - name: Syntax check
         run: |
-          node --check assets/app.v2.3.1.js
+          node --check assets/app.v2.4.0.js
+          node --check scripts/layout-regression-v240.cjs
           node --check assets/mobile-pwa.v2.1.0.js
           node --check service-worker.js
           node --check assets/vendor/html2canvas-1.4.1.min.js
@@ -35,3 +38,4 @@ jobs:
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/skmagic-http.log 2>&1 &
           node scripts/smoke-export.cjs
+          node scripts/layout-regression-v240.cjs
