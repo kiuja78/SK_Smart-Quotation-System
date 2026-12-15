@@ -1478,10 +1478,9 @@
       const material=[...page.querySelectorAll('.sq-feature,.sq-card,.sq-feature-flow,.sq-flow-product')];
       const worst=material.reduce((n,el)=>Math.max(n,el.getBoundingClientRect().bottom),0);
       if(worst>allowedBottom+2){throw new Error('A4 페이지 하단 영역이 넘쳤습니다. 페이지 분할을 다시 확인해 주세요.');}
-      const canvas=await html2canvas(page,{backgroundColor:'#fff',scale:2,useCORS:true,allowTaint:false,logging:false,scrollX:0,scrollY:0,windowWidth:1100,
-        onclone:doc=>doc.querySelectorAll('.detail-photo img').forEach(img=>{img.style.visibility='hidden'})});
-      paintOriginalProductPhotos(canvas,page);
-      return canvas;
+      // All product photos were converted to verified, safe data URLs above.
+      // Render exactly once. A secondary canvas overlay duplicated some photos.
+      return await html2canvas(page,{backgroundColor:'#fff',scale:2,useCORS:true,allowTaint:false,logging:false,scrollX:0,scrollY:0,windowWidth:1100});
     }finally{container.remove();}
   }
   async function renderCanvas(){return capturePaperPage($('paper').querySelector('.paper-page'));}
