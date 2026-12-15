@@ -58,7 +58,7 @@ const seed={
   await page.locator('[data-index="0"] [data-basic-field="size"]').fill('255(W) × 520(D) × 1,145(H) mm');
   await page.locator('[data-index="0"] [data-basic-save="0"]').click();
   await page.waitForTimeout(380);
-  assert.ok((await page.locator('.sq-card-efficient').first.innerText()).includes('255(W) × 520(D) × 1,145(H) mm'));
+  assert.ok((await page.locator('.sq-card-efficient').first().innerText()).includes('255(W) × 520(D) × 1,145(H) mm'));
   assert.ok(!fatal,fatal);
   fs.mkdirSync('/tmp/skmagic-layout-previews',{recursive:true});
   for(let i=0;i<Math.min(metrics.pages,3);i++){
