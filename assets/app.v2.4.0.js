@@ -1436,6 +1436,7 @@
     if(!p.width||!p.height)throw new Error('견적서 출력 크기를 확인할 수 없습니다.');
     const scaleX=canvas.width/p.width,scaleY=canvas.height/p.height;
     window.__skQuotePhotoDebug={page:[p.x,p.y,p.width,p.height],canvas:[canvas.width,canvas.height],holders:[]};
+    (window.__skQuotePhotoDebugHistory ||= []).push(window.__skQuotePhotoDebug);
     for(const holder of page.querySelectorAll('.detail-photo')){
       const img=holder.querySelector('img'),model=holder.closest('.detail-card')?.dataset.detailModel||'제품';
       if(!img||!img.naturalWidth||!img.naturalHeight||!/^data:image\//i.test(img.currentSrc||img.src||'')){

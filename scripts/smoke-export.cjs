@@ -84,7 +84,7 @@ async function runTest(browser,blockedImage){
     return out;
   });
   console.log('PHOTO_CHECKS',JSON.stringify(photoChecks));
-  console.log('PHOTO_DEBUG',JSON.stringify(await page.evaluate(()=>window.__skQuotePhotoDebug||null)));
+  console.log('PHOTO_DEBUG_HISTORY',JSON.stringify(await page.evaluate(()=>window.__skQuotePhotoDebugHistory||null)));
   assert.ok(photoChecks.some(x=>x.hasHolder),'No product photo holder in quote export.');
   for(const check of photoChecks.filter(x=>x.hasHolder)){
     assert.ok(check.red>12,'Product photo pixels missing on '+check.page+': '+JSON.stringify(photoChecks));
