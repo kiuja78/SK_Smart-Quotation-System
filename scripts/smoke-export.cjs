@@ -54,24 +54,36 @@ async function runTest(browser,blockedImage){
   await page.waitForFunction(()=>window.SKMagicQuoteShare?.files()?.length>0,undefined,{timeout:45000});
   // The PDF and shared PNG are built from the same canvas. Confirm a real
   // original image contributes visible (red SK logo) pixels below the header.
-  const hasPhoto=await page.evaluate(async()=>{
+  const photoCheck=await page.evaluate(async()=>{
     const file=window.SKMagicQuoteShare.files()[0];
     const image=await createImageBitmap(file);
+    const source=document.querySelector('#paper .paper-page');
+    const holder=source?.querySelector('.detail-photo');
+    if(!source||!holder)return {hasPhoto:false,error:'Missing quote photo holder'};
+    const base=source.getBoundingClientRect(),region=holder.getBoundingClientRect();
+    const xRatio=image.width/base.width,yRatio=image.height/base.height;
+    const x0=Math.max(0,Math.floor((region.left-base.left)*xRatio));
+    const x1=Math.min(image.width,Math.ceil((region.right-base.left)*xRatio));
+    const y0=Math.max(0,Math.floor((region.top-base.top)*yRatio));
+    const y1=Math.min(image.height,Math.ceil((region.bottom-base.top)*yRatio));
     const canvas=document.createElement('canvas');
     canvas.width=image.width;canvas.height=image.height;
     const ctx=canvas.getContext('2d',{willReadFrequently:true});
     ctx.drawImage(image,0,0);
-    const {data,width,height}=ctx.getImageData(0,0,canvas.width,canvas.height);
-    let red=0;
-    for(let y=Math.floor(height*.37);y<Math.floor(height*.91);y+=2){
-      for(let x=Math.floor(width*.03);x<Math.floor(width*.40);x+=2){
+    const {data,width}=ctx.getImageData(0,0,canvas.width,canvas.height);
+    let red=0,nonwhite=0;
+    for(let y=y0;y<y1;y++){
+      for(let x=x0;x<x1;x++){
         const i=(y*width+x)*4;
-        if(data[i]>130&&data[i]>data[i+1]*1.35&&data[i]>data[i+2]*1.35)red++;
+        const r=data[i],g=data[i+1],b=data[i+2];
+        if(r>130&&r>g*1.35&&r>b*1.35)red++;
+        if(Math.min(r,g,b)<190)nonwhite++;
       }
     }
-    return red>18;
+    return {hasPhoto:red>15,red,nonwhite,rect:[x0,y0,x1,y1],page:[image.width,image.height]};
   });
-  assert.ok(hasPhoto,'Saved PNG must include the original product logo/photo pixels');
+  console.log('PHOTO_CHECK',JSON.stringify(photoCheck));
+  assert.ok(photoCheck.hasPhoto,'Saved PNG must include product-image pixels in the correct card: '+JSON.stringify(photoCheck));
   await page.locator('#closeModal').click();
   const downloadPromise=page.waitForEvent('download',{timeout:50000});
   await page.locator('#savePdfBtn').click();
