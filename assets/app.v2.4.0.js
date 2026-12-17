@@ -33,7 +33,7 @@
   const supplierDefaults={name:'SK인텔리스(주)',number:'104-86-48203',ceo:'안무인',address:'서울특별시 종로구 청계천로 85, 18층(관철동, 삼일빌딩)',type:'도소매',category:'전자, 전기제품'};
   let supplier={...supplierDefaults};
   let imageOverrides=new Map(),activeCanvas=null,toastTimer=null,saveTimer=null;
-  let form={customer:'',recipientKind:'auto',recipientSuffix:'',showExisting:false,existingModel:'',existingMonths:'',existingUsePeriod:'',existingRental:'',date:dateText(),manager:'',phone:'',managerId:'',month:'',category:'전체',search:'',productId:'',customerType:'신규',quantity:1,special:false,specialAmount:'',specialMonths:'',promoIndex:'',manualPromoName:'',manualPromoMode:'text',manualPromoMonths:'',manualPromoPrice:'',manualPromoNote:'',showMonthly:true,showCommit:true,showImages:true,showDetails:true,note:''};
+  let form={customer:'',recipientKind:'auto',recipientSuffix:'',showExisting:false,existingModel:'',existingMonths:'',existingUsePeriod:'',existingRental:'',date:dateText(),manager:'',phone:'',managerId:'',month:'',category:'전체',search:'',productId:'',customerType:'신규',quantity:1,special:false,specialAmount:'',specialMonths:'',promoIndex:'',manualPromoName:'',manualPromoMode:'text',manualPromoMonths:'',manualPromoPrice:'',manualPromoNote:'',showMonthly:true,totalDisplayMode:'combined',showCommit:true,showImages:true,showDetails:true,note:''};
   function notify(text){const node=$('toast');node.textContent=text;node.classList.add('active');clearTimeout(toastTimer);toastTimer=setTimeout(()=>node.classList.remove('active'),3000)}
   function alertBanner(text){$('globalAlert').textContent=text;$('globalAlert').classList.toggle('visible',!!text)}
   function store(){clearTimeout(saveTimer);saveTimer=setTimeout(()=>{try{localStorage.setItem(KEY,JSON.stringify({form,quotes}));localStorage.setItem(MANAGER_KEY,JSON.stringify(managers));localStorage.setItem(SUPPLIER_KEY,JSON.stringify(supplier));localStorage.setItem(FEATURE_LIBRARY_KEY,JSON.stringify(modelFeatureLibrary));$('draftState').textContent='이 브라우저에 저장됨'}catch(e){$('draftState').textContent='저장 실패 · 백업 필요';console.warn(e)}},180)}
@@ -983,8 +983,9 @@
     </section>` : '';
     const replacementLabel = oldContractVisible && quotes.length ? '<div class="sq-replacement-heading"><span>교체 제안 제품</span></div>' : '';
     const tableHtml = quotes.length?`<div class="quote-table-section"><table class="paper-table quote-prices"><colgroup><col style="width:16%"><col style="width:11%"><col style="width:17%"><col style="width:12%"><col style="width:14%"><col style="width:14%"><col style="width:16%"></colgroup><thead><tr><th>모델명</th><th>의무기간</th><th>점검조건</th><th>등록·설치비</th><th>정상구독료</th><th>할인구독료</th><th>견적구독료</th></tr></thead><tbody>${quotes.map(paperRow).join('')}</tbody></table></div>`:'<div class="empty-paper">왼쪽에서 제품과 계약조건을 선택해<br>견적에 추가해주세요.</div>';
-    const monthlyHtml = quotes.length&&form.showMonthly?`<div class="monthly-summary"><div class="paper-section-title"><span>수량별 월 총 구독료</span></div><table class="paper-table qty-summary"><thead><tr><th>모델명</th><th>수량</th><th>월 구독료</th><th>월 합계</th></tr></thead><tbody>${quotes.map(q=>`<tr><td>${escapeHtml(q.model)}</td><td>${q.qty}대</td><td>${won(q.monthly)}</td><td>${won(q.monthly*q.qty)}</td></tr>`).join('')}<tr class="total-row"><td colspan="3">월 총 구독료 (프로모션 종료 후)</td><td>${won(t.normalMonthly)}</td></tr></tbody></table></div>`:'';
-    const commitHtml = quotes.length&&form.showCommit?`<div class="commit-summary"><div class="commit-card"><small>의무기간 기준 총 구독료</small><b>${won(t.obligation)}</b></div><div class="commit-card accent"><small>프로모션 반영 예상 총액</small><b>${won(t.actual)}</b></div></div>`:'';
+    const separateTotals=form.totalDisplayMode==='separate';
+    const monthlyHtml = quotes.length&&form.showMonthly?`<div class="monthly-summary"><div class="paper-section-title"><span>${separateTotals?'견적안별 수량·월 구독료 (비교용)':'수량별 월 총 구독료'}</span></div><table class="paper-table qty-summary"><thead><tr><th>${separateTotals?'비교안 / 모델명':'모델명'}</th><th>수량</th><th>월 구독료</th><th>월 합계</th></tr></thead><tbody>${quotes.map((q,i)=>`<tr><td>${separateTotals?`<b>비교안 ${i+1}</b> · `:''}${escapeHtml(q.model)}</td><td>${q.qty}대</td><td>${won(q.monthly)}</td><td>${won(q.monthly*q.qty)}</td></tr>`).join('')}${separateTotals?'':`<tr class="total-row"><td colspan="3">월 총 구독료 (프로모션 종료 후)</td><td>${won(t.normalMonthly)}</td></tr>`}</tbody></table>${separateTotals?'<p class="sq-compare-warning">※ 각 행은 별도의 비교 견적안입니다. 월 합계는 해당 견적안의 수량에만 적용되며, 서로 합산하지 않습니다. 프로모션 종료 후 기준입니다.</p>':''}</div>`:'';
+    const commitHtml = quotes.length&&form.showCommit?(separateTotals?`<div class="monthly-summary sq-compare-commit"><div class="paper-section-title"><span>견적안별 의무기간 총 구독료 (비교용)</span></div><table class="paper-table qty-summary"><thead><tr><th>비교안 / 모델명</th><th>수량</th><th>의무기간 기준</th><th>프로모션 반영 예상</th></tr></thead><tbody>${quotes.map((q,i)=>`<tr><td>비교안 ${i+1} · ${escapeHtml(q.model)}</td><td>${q.qty}대</td><td>${won((Number(q.monthly)||0)*(Number(q.months)||0)*(Number(q.qty)||1))}</td><td>${won(totalFor(q))}</td></tr>`).join('')}</tbody></table><p class="sq-compare-warning">※ 비교안별 개별 예상금액이며, 전체 합산금액이 아닙니다.</p></div>`:`<div class="commit-summary"><div class="commit-card"><small>의무기간 기준 총 구독료</small><b>${won(t.obligation)}</b></div><div class="commit-card accent"><small>프로모션 반영 예상 총액</small><b>${won(t.actual)}</b></div></div>`):'';
     const hasBenefitNote = /혜택|할인|무상|무료|면제|지원|교체|증정|반값|특가/.test(String(form.note||''));
     const noteHtml = String(form.note||'').trim()
       ? `<section class="paper-benefit-note" aria-label="혜택 및 특이사항"><span class="note-label">${hasBenefitNote?'혜택 · 특이사항':'특이사항'}</span><div class="note-copy">${escapeHtml(String(form.note).trim())}</div></section>` : '';
@@ -1050,7 +1051,7 @@
     $('existingUsePeriod').value=form.existingUsePeriod??'';
     $('existingRental').value=form.existingRental??'';
     $('existingContractFields').classList.toggle('hidden',!form.showExisting);
-    $('showMonthly').checked=!!form.showMonthly;$('showCommit').checked=!!form.showCommit;$('showImages').checked=!!form.showImages;$('showDetails').checked=!!form.showDetails;$('specialToggle').checked=!!form.special;$('manualPromoMode').value=form.manualPromoMode||'text';}
+    $('showMonthly').checked=!!form.showMonthly;$('totalDisplayMode').value=form.totalDisplayMode==='separate'?'separate':'combined';$('showCommit').checked=!!form.showCommit;$('showImages').checked=!!form.showImages;$('showDetails').checked=!!form.showDetails;$('specialToggle').checked=!!form.special;$('manualPromoMode').value=form.manualPromoMode||'text';}
   function setupEditorAccordions(){
     const panels=[...document.querySelectorAll('#page-write .editor-column > .panel')];
     panels.forEach((panel,i)=>{
@@ -1098,6 +1099,7 @@
         renderPaper();store();
       });
     }
+    $('totalDisplayMode').addEventListener('change',e=>{form.totalDisplayMode=e.target.value==='separate'?'separate':'combined';renderPaper();store()});
     for(const [id,key] of [['showMonthly','showMonthly'],['showCommit','showCommit'],['showImages','showImages'],['showDetails','showDetails']]){$(id).addEventListener('change',e=>{form[key]=e.target.checked;renderPaper();store()});}
     $('openManagerMenu').addEventListener('click',()=>switchPage('managers'));
     $('savedManagerSelect').addEventListener('change',e=>{if(e.target.value)useSavedManager(e.target.value);else{form.managerId='';store()}});
