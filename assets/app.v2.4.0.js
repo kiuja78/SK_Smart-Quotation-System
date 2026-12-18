@@ -30,7 +30,7 @@
   const same=(a,b)=>String(a??'')===String(b??'');
   let archive={},currentSnap=null,products=[],quotes=[],history=[],selection={},chosenPromoIndex=-1,sourceReady=false;
   let managers=[];
-  const supplierDefaults={name:'SK인텔리스(주)',number:'104-86-48203',ceo:'안무인',address:'서울특별시 종로구 청계천로 85, 18층(관철동, 삼일빌딩)',type:'도소매',category:'전자, 전기제품'};
+  const supplierDefaults={name:'SK인텔릭스(주)',number:'104-86-48203',ceo:'안무인',address:'서울특별시 종로구 청계천로 85, 18층(관철동, 삼일빌딩)',type:'도소매',category:'전자, 전기제품'};
   let supplier={...supplierDefaults};
   let imageOverrides=new Map(),activeCanvas=null,toastTimer=null,saveTimer=null;
   let form={customer:'',recipientKind:'auto',recipientSuffix:'',showExisting:false,existingModel:'',existingMonths:'',existingUsePeriod:'',existingRental:'',date:dateText(),manager:'',phone:'',managerId:'',month:'',category:'전체',search:'',productId:'',customerType:'신규',quantity:1,special:false,specialAmount:'',specialMonths:'',promoIndex:'',manualPromoName:'',manualPromoMode:'text',manualPromoMonths:'',manualPromoPrice:'',manualPromoNote:'',showMonthly:true,totalDisplayMode:'combined',showCommit:true,showImages:true,showDetails:true,note:''};
