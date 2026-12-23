@@ -1,10 +1,10 @@
 /* SK Magic V2.4: shell-only cache; monthly pricing is network-only. */
-const CACHE_NAME='sk-quote-shell-v2.4.2';
+const CACHE_NAME='sk-quote-shell-v2.4.3';
 const APP_SHELL=[
  './','./index.html','./manifest.webmanifest',
  './assets/style.v1.8.0.css','./assets/detail-polish.v1.9.6.css',
  './assets/feature-curation.v1.9.9.css','./assets/mobile.v2.1.0.css',
- './assets/admin-access.v2.2.0.css','./assets/print-layout.v2.4.0.css',
+ './assets/admin-access.v2.2.0.css','./assets/print-layout.v2.4.0.css?v=2.4.3',
  './assets/mobile-pwa.v2.1.0.js','./assets/admin-access.v2.2.1.js',
  './assets/app.v2.4.0.js?v=2.4.2',
  './assets/skmagic_logo_fitted.png','./assets/skmagic_logo_original.png',
