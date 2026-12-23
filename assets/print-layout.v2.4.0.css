@@ -47,3 +47,46 @@
 :is(#paper,.export-paper) .sq-page-tight .sq-card-efficient .sq-photo{height:180px!important;min-height:180px!important;max-height:180px!important}
 :is(#paper,.export-paper) .sq-feature-flow{margin-top:11px!important}
 :is(#paper,.export-paper) .sq-flow-page .continuation-header{margin-bottom:11px!important}
+
+
+/* V2.4.3 — keep original photo size; separate the basic-info column.
+   Applied to both on-screen preview and exported A4 pages. */
+:is(#paper,.export-paper) .sq-card-efficient .sq-card-hero,
+:is(#paper,.export-paper) .first-page .sq-card-efficient .sq-card-hero,
+:is(#paper,.export-paper) .details-page .sq-card-efficient .sq-card-hero,
+:is(#paper,.export-paper) .sq-summary-single .sq-card-efficient .sq-card-hero,
+:is(#paper,.export-paper) .sq-summary-many .sq-card-efficient .sq-card-hero,
+:is(#paper,.export-paper) .sq-summary-multiproduct .sq-card-efficient .sq-card-hero,
+:is(#paper,.export-paper) .sq-shared-page .sq-card-efficient .sq-card-hero,
+:is(#paper,.export-paper) .sq-shared-page.details-page .sq-card-efficient .sq-card-hero {
+  display:grid!important;
+  grid-template-columns:165px minmax(0,1fr)!important;
+  column-gap:28px!important;
+  align-items:start!important;
+  min-width:0!important;
+}
+:is(#paper,.export-paper) .sq-card-efficient .sq-card-hero > .sq-photo {
+  grid-column:1!important;
+  grid-row:1!important;
+  width:165px!important;
+  min-width:165px!important;
+  max-width:165px!important;
+  justify-self:start!important;
+}
+:is(#paper,.export-paper) .sq-card-efficient .sq-card-hero > .sq-spec-panel {
+  grid-column:2!important;
+  grid-row:1!important;
+  min-width:0!important;
+  width:100%!important;
+  max-width:100%!important;
+  padding-left:6px!important;
+  margin-left:0!important;
+  box-sizing:border-box!important;
+}
+:is(#paper,.export-paper) .sq-card-efficient .sq-spec-panel .sq-fact {
+  min-width:0!important;
+}
+:is(#paper,.export-paper) .sq-card-efficient .sq-spec-panel .sq-fact-val {
+  min-width:0!important;
+  overflow-wrap:anywhere!important;
+}
